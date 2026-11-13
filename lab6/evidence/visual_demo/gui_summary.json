@@ -1,0 +1,13 @@
+{
+  "output": "/root/autodl-tmp/vnav2023/lab6/results/office-demo019-visual-qryrzfct",
+  "displayed_frames": 3361,
+  "last_errors": {
+    "stamp_ns": 260954900000,
+    "rotation_deg": 0.09737653511833698,
+    "translation_direction_l2": 0.36981309377873134,
+    "body_position_delta": 0.0072202075492533106
+  },
+  "child_exit_code": 0,
+  "stopped_by_user": true,
+  "display_fps": 13.474508598676067
+}

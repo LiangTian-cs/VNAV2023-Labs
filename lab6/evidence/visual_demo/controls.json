@@ -1,0 +1,29 @@
+{
+  "numeric_reference120_pass": true,
+  "gui_errors_match_logged_metrics": true,
+  "pause_pass": true,
+  "resume_pass": true,
+  "pause_counts": [
+    31,
+    31
+  ],
+  "after_resume_frames": 61,
+  "active_run_ctrl_c_pass": true,
+  "shutdown_seconds": 3.919483073055744,
+  "owned_children_gone": true,
+  "output": "/root/autodl-tmp/vnav2023/lab6/results/office-demo019-visual-4e6qprup",
+  "gui": "/root/autodl-tmp/vnav2023/lab6/results/gui019-pwrao2c0",
+  "visual": {
+    "output": "/root/autodl-tmp/vnav2023/lab6/results/office-demo019-visual-4e6qprup",
+    "displayed_frames": 50,
+    "last_errors": {
+      "stamp_ns": 26654879999,
+      "rotation_deg": 0.0046520979836052485,
+      "translation_direction_l2": 0.018628246667064,
+      "body_position_delta": 0.0006046318380010625
+    },
+    "child_exit_code": 0,
+    "stopped_by_user": true,
+    "display_fps": 7.532168829502804
+  }
+}

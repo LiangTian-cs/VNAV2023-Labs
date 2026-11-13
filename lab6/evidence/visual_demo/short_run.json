@@ -1,0 +1,17 @@
+{
+  "output": "/root/autodl-tmp/vnav2023/lab6/results/office-demo019-visual-3kpozil6",
+  "gui": "/root/autodl-tmp/vnav2023/lab6/results/gui019-bgo80j15",
+  "visual": {
+    "output": "/root/autodl-tmp/vnav2023/lab6/results/office-demo019-visual-3kpozil6",
+    "displayed_frames": 112,
+    "last_errors": {
+      "stamp_ns": 30004879999,
+      "rotation_deg": 0.00597574112920618,
+      "translation_direction_l2": 0.006455081313074147,
+      "body_position_delta": 0.00022458295879774617
+    },
+    "child_exit_code": 0,
+    "stopped_by_user": true,
+    "display_fps": 12.462249594375827
+  }
+}

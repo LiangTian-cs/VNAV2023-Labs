@@ -1,0 +1,16 @@
+{
+  "config": {
+    "loss": "cauchy",
+    "pixel_scale": 0.5,
+    "max_nfev": 80,
+    "magsac_threshold_px": 1.0,
+    "probability": 0.999,
+    "ransac_iterations": 2000,
+    "low_parallax_deg": 0.1
+  },
+  "robust_pose_sha256": "be540aad19fee25e3ddc6a52064958bd8a280a28eb7cf0f27344a1ad39b450ba",
+  "run_robust_sha256": "323686b0c7df22a7a98a0fc356f70bbefd747474079c4c5fd146416937d87eac",
+  "heldout": "lab6/results/office-frozen-ouzz_bc3",
+  "new_heldout_pairs": 100,
+  "post_holdout_retuning_allowed": false
+}

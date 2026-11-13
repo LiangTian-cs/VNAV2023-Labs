@@ -2,6 +2,22 @@
 
 本目录包含Lab6课程ROS包、额外混合算法、实验报告和复现证据。
 
+## 动态演示
+
+在现有AutoDL环境的本仓库根目录执行。
+
+```bash
+bash lab6/versions/019/build.sh
+DISPLAY=:99 bash lab6/run_demo.sh
+# 可选短段：DISPLAY=:99 bash lab6/run_demo.sh --limit 120
+```
+
+窗口展示office录制场景的相机图像、SIFT对应点、三维机体运动、GT辅助估计和误差读数。图像与位姿按源时间戳对齐。空格或Pause/Resume控制暂停，3D/top view切换投影，Esc或Ctrl+C退出。桌面沿用VNC :99。显示需要现有环境中的Pillow/Tk。
+
+![Lab6可视化演示](evidence/visual_demo/preview.png)
+
+代码与说明在 `versions/019/`，实际验证在 `evidence/visual_demo/`。原数值入口 `run_best.sh` 保留，用于独立跑完整估计及性能评估。
+
 ## 报告与结果
 
 - 正式报告 `report/autumn_lab6_report.pdf`，4页ICRA双栏。
