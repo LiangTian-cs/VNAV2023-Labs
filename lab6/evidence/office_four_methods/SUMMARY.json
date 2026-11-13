@@ -1,0 +1,288 @@
+{
+  "output": "/root/autodl-tmp/vnav2023/lab6/results/office-full-hu_8dj0r",
+  "input_bag": "/root/autodl-tmp/vnav2023/lab6/data/office_ros1/office.bag",
+  "requested_limit": 0,
+  "playback": "acknowledged original RGB/depth messages; GT interpolated at image stamp",
+  "T_body_camera": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.05
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "extrinsic_source": "VNAV2023 ROS1 lab6 starter; not independently calibrated",
+  "source_sha256": {
+    "ros_pose_node.cpp": "5f1608738cbfef62e4f0edf1822509d10c44311623532a6a8cc94ee810553dc6",
+    "ros_pose_process.inc": "2fa42e99dc72ac4070f571be1d327e59dbe3b01e21c38ac9a443a911af2d9b3a",
+    "solver.hpp": "b7aa4130e253c8758e50c5bf5461845efa5c277b0805e4f365185ed36b23f7c5",
+    "eightpoint_refit.hpp": "652c7030160539c10f8f6d8a2e8719c609553c6a40756a9096912cf649bbe809",
+    "refine_matches.hpp": "9e91f2727a5d18d6ae4487a35256a9eed80b950c3f2387921bd4b43a4079372c",
+    "VERSION.md": "23d6e815c40ca246efafb1409969dc85a94ed6ec0ecbd8f4a1e90fdb9680e80e",
+    "office_inputs.py": "99e3564f58f724455d614730395514e6b00fa9e4a312412f08ce6f8f4dc5b83d",
+    "evaluate_office_ros.py": "a7fe1f8730276df4d9cc0ad48dc6b7b296d7c855c0bd8e0dd4ff5c7a0052dc41",
+    "build.sh": "4c64ab96efcb464d1669d3fe2e898f8e32eba0e06c8ac793385b73b7b9492d0f",
+    "run.sh": "1215e2067acbbf29c80ef2b2fda8584ffa25a18a5c744b34dae7c40a1babdabb"
+  },
+  "success": true,
+  "input_total_messages": 347574,
+  "camera": {
+    "width": 720,
+    "height": 480,
+    "K": [
+      415.69219381653056,
+      0.0,
+      360.0,
+      0.0,
+      415.69219381653056,
+      240.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "D": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "distortion_model": "radial-tangential"
+  },
+  "tf_edges": [
+    [
+      "world",
+      "base_link_gt"
+    ]
+  ],
+  "processed_frames": 3890,
+  "elapsed_seconds": 787.7134038060904,
+  "full_sequence": true,
+  "methods": {
+    "0": {
+      "events": {
+        "INITIALIZED": 1,
+        "ESTIMATED": 3889
+      },
+      "estimated_pose_messages": 3889,
+      "relative_pose_messages": 3889,
+      "statistics": {
+        "rotation_chordal": {
+          "finite": 3889,
+          "median": 0.003274690818050287,
+          "p95": 0.014928945662159658,
+          "max": 0.048406181314741004
+        },
+        "rotation_rad": {
+          "finite": 3889,
+          "median": 0.0023155566011408457,
+          "p95": 0.010556407729546092,
+          "max": 0.03423001016302309
+        },
+        "translation_error": {
+          "finite": 3889,
+          "median": 0.2712776666427753,
+          "p95": 1.319263004160687,
+          "max": 1.998767590023137
+        },
+        "baseline_m": {
+          "finite": 3889,
+          "median": 0.03131197021719605,
+          "p95": 0.0706132888951748,
+          "max": 0.13481196183513217
+        },
+        "matches": {
+          "finite": 3889,
+          "median": 352.0,
+          "p95": 576.0,
+          "max": 795.0
+        },
+        "inliers": {
+          "finite": 3889,
+          "median": 292.0,
+          "p95": 493.0,
+          "max": 703.0
+        },
+        "translation_baseline_ge_1mm": {
+          "pairs": 3887,
+          "median": 0.2708391421889712,
+          "p95": 1.319556147212873,
+          "max": 1.998767590023137
+        }
+      }
+    },
+    "1": {
+      "events": {
+        "INITIALIZED": 1,
+        "ESTIMATED": 3889
+      },
+      "estimated_pose_messages": 3889,
+      "relative_pose_messages": 3889,
+      "statistics": {
+        "rotation_chordal": {
+          "finite": 3889,
+          "median": 0.0016254621012023666,
+          "p95": 0.008144133846921708,
+          "max": 0.0412492567487078
+        },
+        "rotation_rad": {
+          "finite": 3889,
+          "median": 0.001149375337790305,
+          "p95": 0.005758780227677963,
+          "max": 0.02916866319728001
+        },
+        "translation_error": {
+          "finite": 3889,
+          "median": 0.15890780231305918,
+          "p95": 0.8860815632164891,
+          "max": 1.9984548086148737
+        },
+        "baseline_m": {
+          "finite": 3889,
+          "median": 0.03131197021719605,
+          "p95": 0.0706132888951748,
+          "max": 0.13481196183513217
+        },
+        "matches": {
+          "finite": 3889,
+          "median": 352.0,
+          "p95": 576.0,
+          "max": 795.0
+        },
+        "inliers": {
+          "finite": 3889,
+          "median": 291.0,
+          "p95": 493.0,
+          "max": 696.0
+        },
+        "translation_baseline_ge_1mm": {
+          "pairs": 3887,
+          "median": 0.15864356770680307,
+          "p95": 0.8825219632820281,
+          "max": 1.9984548086148737
+        }
+      }
+    },
+    "2": {
+      "events": {
+        "INITIALIZED": 1,
+        "ESTIMATED": 3889
+      },
+      "estimated_pose_messages": 3889,
+      "relative_pose_messages": 3889,
+      "statistics": {
+        "rotation_chordal": {
+          "finite": 3889,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "rotation_rad": {
+          "finite": 3889,
+          "median": 0.0,
+          "p95": 3.6500241499888574e-08,
+          "max": 6.322027276634106e-08
+        },
+        "translation_error": {
+          "finite": 3889,
+          "median": 0.053860726203434295,
+          "p95": 0.3527192455575459,
+          "max": 1.5331700582203989
+        },
+        "baseline_m": {
+          "finite": 3889,
+          "median": 0.03131197021719605,
+          "p95": 0.0706132888951748,
+          "max": 0.13481196183513217
+        },
+        "matches": {
+          "finite": 3889,
+          "median": 352.0,
+          "p95": 576.0,
+          "max": 795.0
+        },
+        "inliers": {
+          "finite": 3889,
+          "median": 287.0,
+          "p95": 487.5999999999999,
+          "max": 692.0
+        },
+        "translation_baseline_ge_1mm": {
+          "pairs": 3887,
+          "median": 0.05380607604238481,
+          "p95": 0.35095050804663386,
+          "max": 1.5331700582203989
+        }
+      }
+    },
+    "3": {
+      "events": {
+        "INITIALIZED": 1,
+        "ESTIMATED": 3889
+      },
+      "estimated_pose_messages": 3889,
+      "relative_pose_messages": 3889,
+      "statistics": {
+        "rotation_chordal": {
+          "finite": 3889,
+          "median": 0.0004078391691511667,
+          "p95": 0.0011220169072528085,
+          "max": 0.0054100426354215
+        },
+        "rotation_rad": {
+          "finite": 3889,
+          "median": 0.0002883858405258918,
+          "p95": 0.000793385783850267,
+          "max": 0.003825480166746302
+        },
+        "translation_error": {
+          "finite": 3889,
+          "median": 0.002492974911468553,
+          "p95": 0.011177069655539731,
+          "max": 0.025092119431459687
+        },
+        "baseline_m": {
+          "finite": 3889,
+          "median": 0.03131197021719605,
+          "p95": 0.0706132888951748,
+          "max": 0.13481196183513217
+        },
+        "matches": {
+          "finite": 3889,
+          "median": 352.0,
+          "p95": 576.0,
+          "max": 795.0
+        },
+        "inliers": {
+          "finite": 3889,
+          "median": 249.0,
+          "p95": 420.0,
+          "max": 585.0
+        },
+        "translation_baseline_ge_1mm": {
+          "pairs": 3887,
+          "median": 0.002494564310780742,
+          "p95": 0.01117773063605739,
+          "max": 0.025092119431459687
+        }
+      }
+    }
+  }
+}

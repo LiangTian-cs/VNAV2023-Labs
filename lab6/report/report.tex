@@ -1,0 +1,129 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{mathptmx,graphicx,amsmath,amssymb,booktabs,url}
+\graphicspath{{assets/}}
+\setlength{\tabcolsep}{3.5pt}
+\title{\LARGE\bf Robot Integration Team Project I\\[3pt]
+Lab 6 report: Robust Relative Pose Estimation\\and ROS Pipeline Acceleration}
+\author{\large\textbf{Author: Zihan Deng}\\student ID: 2420036014\\Lab Group: 20\\Report Date: 27th October 2026}
+\begin{document}\maketitle
+\thispagestyle{empty}\pagestyle{empty}
+\begin{abstract}
+This report evaluates calibrated two-view motion estimation for MIT VNAV 2023 Lab 6. Nister five-point, eight-point, known-rotation two-point, and RGB-D Arun estimators are implemented with OpenGV RANSAC and evaluated on all 3890 RGB/depth frames of a supplied office sequence. Each method produces 3889 relative poses, independently checked from recorded ROS messages. Translation-direction median errors are 0.27084, 0.15864, and 0.05381 for the three image-only estimators; Arun obtains 0.002495 m median translation error. An additional multi-initialization robust estimator reduces unknown-rotation direction median/P95 errors to 0.03041/0.25516. A numerically equivalent hybrid-only pipeline increases measured throughput from 3.29 to 17.15 frames/s. Source-paced replay still accumulates over six seconds of input backlog in difficult intervals; the system is therefore not claimed to be continuously real time. Data provenance, ground-truth-assisted visualization, and remaining direction failures are explicitly reported.
+\end{abstract}
+\noindent\textbf{Index Terms---}Relative pose, essential matrix, RANSAC, OpenGV, RGB-D, ROS.
+
+\section{Task and Experimental Scope}
+The course requires comparing three calibrated 2D--2D methods and one 3D--3D method~\cite{course}. All use SIFT correspondences from Lab 5. This implementation additionally applies bidirectional LK refinement; the eight-point branch includes normalized inlier refitting and a geometric-cost acceptance rule. These additions are disclosed rather than presented as unmodified OpenGV defaults.
+The best unknown-rotation research estimator is retained as the recommended single-algorithm runtime. Required-method experiments remain as evidence; they need not run whenever the best estimator is launched. No new flight, Unity run, or controller change is part of this work.
+
+\section{Theory and Minimal Solvers}
+\subsection{Convention and the five-point method}
+Let $f_1,f_2$ be calibrated unit bearing vectors. Relative pose maps camera 2 coordinates to camera 1:
+\begin{equation}
+P_1=R_{12}P_2+t_{12},\quad E=[t_{12}]_\times R_{12},\quad f_1^T E f_2=0.
+\end{equation}
+Each correspondence supplies one scalar linear constraint on nine entries of $E$. Five generic correspondences leave a four-dimensional linear nullspace. Parameterize $E=xE_1+yE_2+zE_3+E_4$ in a valid affine chart, then impose
+\begin{equation}
+\det E=0,\quad 2EE^TE-\operatorname{tr}(EE^T)E=0.
+\end{equation}
+Polynomial elimination yields a problem of degree up to ten~\cite{nister}. Recover real candidates, decompose each into rotation and translation direction, and resolve ambiguity with additional correspondences and cheirality. No monocular metric translation scale is recovered.
+
+Pure rotation or zero baseline makes translation direction unobservable. Collinear/critical point arrangements may remove independent constraints. Small baseline and distant features are important conditioning problems even when the algebraic problem is not exactly degenerate. A planar scene should not be indiscriminately equated with failure of every calibrated five-point configuration; it differs from degeneracies of a linear eight-point fit. Miscalibration, repeated textures and moving objects are model violations, not all mathematical degeneracies.
+
+\subsection{RANSAC iteration count}
+For inlier probability $w$, sample size $s$, and desired success probability $p$, the independent-draw approximation is
+\begin{equation}
+N=\left\lceil\frac{\log(1-p)}{\log(1-w^s)}\right\rceil.
+\end{equation}
+For $w=0.5,p=0.99$, theoretical five-point sampling requires 146 trials, versus 17 for two points. This assumes a nondegenerate all-inlier sample can yield the correct model. The installed OpenGV NISTER implementation samples $5+3=8$ points, and EIGHTPT samples $8+1=9$, using extra points for disambiguation; actual implementation budgets must use the actual sample size. RANSAC is bounded by 2000 iterations with probability parameter 0.999 in the evaluated implementation.
+
+\subsection{Known rotation: a two-point minimal solver}
+If $R_{12}$ is known, translation direction has two degrees of freedom. For two correspondences, construct
+\begin{equation}
+A_i=\big((R_{12}f_{2,i})\times f_{1,i}\big)^T,\quad At=0.
+\end{equation}
+When $A$ has rank two, its nullspace is one-dimensional. Use its smallest right singular vector, normalize, and resolve the sign by positive depth. Parallel or nearly zero rows are degenerate or ill-conditioned. One correspondence generally does not determine a unique direction.
+A RANSAC implementation repeatedly samples two correspondences, rejects rank-deficient samples, scores fixed-rotation translation candidates, updates the best consensus, and refines direction without freeing rotation. Here relative rotation is obtained from synchronized ground truth, as explicitly allowed by the course; this is not autonomous IMU integration.
+
+\subsection{Arun RGB-D registration}
+Registered depth converts calibrated rays into metric 3D correspondences. After centering points, let $H=\sum_i \tilde P_{2,i}\tilde P_{1,i}^T=U\Sigma V^T$. Then
+\begin{equation}
+R=V\operatorname{diag}(1,1,\det(VU^T))U^T,\quad
+t=\bar P_1-R\bar P_2.
+\end{equation}
+OpenGV applies this rigid registration inside RANSAC. Depth supplies metric scale; its translation error must not be plotted as though it were unit-direction error.
+
+\section{Data, Calibration and Evaluation}
+The supplied office ZIP contains a ROS2 recording converted losslessly to an uncompressed ROS1 bag. All 19 topics and 347574 messages retain their recording timestamps; all 3890 RGB and depth image pixel payloads and header stamps were checked. Identity with the old ROS1 course download cannot be established without its published hash.
+Images are $720\times480$, with $f_x=f_y=415.69219$, $(c_x,c_y)=(360,240)$ and zero provided distortion. RGB is \texttt{rgb8}; registered depth is \texttt{32FC1} in meters. The course body-to-camera transform is used; the recording does not independently calibrate it. Ground-truth position is linearly interpolated and orientation uses SLERP at image timestamps, with interpolation brackets no larger than 5.000001 ms.
+Keypoints are undistorted before solving. Ground-truth camera relative pose is $T_{12}=(T_{WC,1})^{-1}T_{WC,2}$. The reported errors are
+\begin{align}
+e_R&=\|R_{12}-\hat R_{12}\|_F,\\
+e_d&=\left\|t_{12}/\|t_{12}\|-\hat t_{12}/\|\hat t_{12}\|\right\|_2,\\
+e_t&=\|t_{12}-\hat t_{12}\|_2\quad\text{(RGB-D only)}.
+\end{align}
+For interpretability, rotation angle obeys $e_R=2\sqrt{2}\sin(\theta/2)$. All 3889 pairs are processed and recorded. Direction summaries exclude two pairs with baseline below 1 mm, leaving 3887; their estimates are not deleted. Absolute displays compose the previous ground-truth pose with the estimated relative motion, using ground-truth monocular scale. They are not independently accumulated visual odometry.
+
+\section{Required Algorithm Results}
+Each method yields 3889 relative and 3889 display poses without rejected input or missing timestamps. Independent NumPy/SciPy verification of the recorded messages agrees with the implementation to floating-point precision.
+\begin{table}[t]\centering
+\caption{Full-sequence median/P95 errors. Direction L2 and meters are distinct quantities.}
+\begin{tabular}{lrr}\toprule
+Method & Rotation (deg) & Translation\\\midrule
+5pt & 0.1327 / 0.6048 & 0.2708 / 1.3196\\
+8pt + refit & 0.0659 / 0.3300 & 0.1586 / 0.8825\\
+Known-R 2pt & 0 / $\approx0$ & 0.0538 / 0.3510\\
+Arun RGB-D & 0.0165 / 0.0455 & 0.00249 / 0.01118 m\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure*}[t]\centering
+\includegraphics[width=.49\textwidth]{required_rotation.pdf}\hfill
+\includegraphics[width=.49\textwidth]{required_direction.pdf}
+\caption{Required 2D--2D comparison on consecutive office frames: rotation chordal error (left) and unit translation-direction L2 (right). Both use all preserved results; direction display masks only the two sub-millimeter-baseline pairs.}
+\end{figure*}
+Using the course's descriptive expectations, 98.77\%/99.87\% of five/eight-point rotations are below $1^\circ$, while 66.14\%/86.00\% of their direction errors are below 0.5. The known-R branch has 72.11\% below direction error 0.1. Arun has 99.72\% of rotations below $0.1^\circ$ and maximum metric translation error 0.02509 m. That metric bound is not proof of a normalized-direction threshold. Expectations apply to most frames, not a guarantee of every frame being exact.
+The refined eight-point branch outperforms the evaluated five-point baseline here, although the course suggests five points may perform slightly better. This result is specific to the implemented refinement and data; it is not a universal ranking of the minimal solvers.
+\begin{figure}[t]\centering
+\includegraphics[width=.95\columnwidth]{arun_errors.pdf}
+\caption{Arun errors, with metric translation on its own axis. Depth and known rotation are additional information and must be disclosed in comparisons.}
+\end{figure}
+
+\section{Additional Robust Estimation and Acceleration}
+\subsection{Multi-initialization refinement}
+The additional hybrid refines three initializations: legacy five-point, legacy eight-point, and MAGSAC. It optimizes rotation on SO(3) and unit translation on the sphere using a Cauchy loss, then selects using image-derived geometric quality, never ground-truth error. All 3889 final hybrid estimates converge. Relative to the old eight-point branch, direction median/P95 decrease from 0.15864/0.88252 to 0.03041/0.25516; the mean decreases from 0.26042 to 0.07434.
+There remain seven direction errors above $90^\circ$, and 405 pairs worsen even though 3484 improve. The worst pair has about 7.10 mm displacement and 0.01470 degree median parallax; low residual and convergence do not establish correct observable translation. Weak parallax is supported as an important factor, not asserted as a proven explanation for every failure.
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{hybrid_cdf.pdf}
+\caption{Direction-error CDF for unknown-rotation baselines and the hybrid, using the same image correspondences and baseline mask. Known-R and depth methods are not silently mixed into this comparison.}
+\end{figure}
+
+\subsection{Numerically equivalent runtime}
+Profiling identifies repeated SIFT extraction as the main bottleneck. The accelerated version fuses detection/description, caches previous-frame features, uses eight OpenCV frontend threads, and processes the unchanged hybrid solver in four spawned workers. A bounded window of eight and ordered publication preserve all frames and timestamps. It emits only hybrid results rather than eight simultaneous diagnostic branches, while retaining all three required hybrid initializations. No feature count, RANSAC budget, or numerical accuracy is reduced.
+\begin{table}[t]\centering
+\caption{Whole-sequence workflow timings, excluding node startup. These compare output workloads as well as scheduling.}
+\begin{tabular}{lrr}\toprule
+Workflow & Wall time (s) & Frames/s\\\midrule
+Original eight-branch research run &1183.615&3.287\\
+Accelerated hybrid-only run &226.756&17.155\\
+Source-paced hybrid-only run &241.653&16.097\\\bottomrule
+\end{tabular}
+\end{table}
+Both accelerated runs exactly match original bearing hashes, initializer matrices and relative-pose matrices; display-pose maximum difference is $4.44\times10^{-16}$. All 3889 hybrid estimates converge. The speedup is 5.22 times for the complete measured workflows, not a claim that the numerical solver alone is 5.22 times faster.
+The source spans 236.950 s. Source-paced replay has median/P95 input lateness 0.545/5.706 s and maximum 6.242 s. After sending a frame, pose callback latency has median/P95 0.394/0.654 s, which excludes input backlog. Mean throughput therefore does not establish continuous real time. A concurrent-initializer trial failed unchanged numerical-equivalence criteria and was not adopted.
+
+\section{Verification, Delivery and Limitations}
+The independent course package is built in its own catkin overlay and retains \texttt{pose\_estimation.cpp}, \texttt{cameraCallback}, \texttt{calibrateKeypoints}, \texttt{evaluateRPE}, and \texttt{video\_tracking.launch}. It packages the tested implementation instead of claiming the upstream skeleton was filled line by line. A real launch-driven 120-frame test verifies all four methods: 952 ROS poses and every CSV value match the full-run reference prefix exactly. Full-sequence scientific results come from retained versions 008/013/015; a full017 replay is not claimed.
+Sixty synthetic method/scene tests provide implementation regression evidence, not an official requirement for sixty perfect real image pairs. Package operation and independently verified metrics likewise do not imply every estimate is accurate. Optional no-RANSAC tests and a newly collected racing visual bag are not included. Existing environments, Lab3/4 and frozen results remain unchanged.
+
+\section{Conclusion}
+The prescribed algorithms have complete recorded-sequence comparisons, interpretable metrics and reproducible ROS evidence. The additional hybrid improves most direction estimates while retaining failures in evaluation. Caching and bounded parallelism substantially accelerate the practical runtime without changing numerical outputs, although bursty frontend work still prevents a claim of continuous real time. The remaining deliverable is to present these measured results faithfully rather than tune until every weak-parallax frame appears correct.
+
+\begin{thebibliography}{9}
+\bibitem{course} MIT VNAV, ``Lab 6: Motion estimation,'' 2023. \url{https://vnav.mit.edu/labs_2023/lab6/exercises.html}.
+\bibitem{nister} D. Nister, ``An efficient solution to the five-point relative pose problem,'' in \emph{Proc. IEEE CVPR}, vol. 2, 2003.
+\bibitem{opengv} L. Kneip and P. Furgale, ``OpenGV: A unified and generalized approach to real-time calibrated geometric vision,'' in \emph{Proc. IEEE ICRA}, 2014.
+\end{thebibliography}
+\end{document}

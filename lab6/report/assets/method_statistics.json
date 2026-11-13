@@ -1,0 +1,51 @@
+[
+  {
+    "method": "Nister 5pt",
+    "rotation_frames": 3889,
+    "direction_or_metric_frames": 3887,
+    "rotation_median_deg": 0.13267162046902822,
+    "rotation_p95_deg": 0.6048376097222709,
+    "translation_unit": "unit_direction_L2",
+    "translation_median": 0.2708391421889712,
+    "translation_p95": 1.319556147212873,
+    "rotation_below_reference_fraction": 0.9876574955001286,
+    "translation_below_reference_fraction": 0.6614355544121431
+  },
+  {
+    "method": "8pt + refit",
+    "rotation_frames": 3889,
+    "direction_or_metric_frames": 3887,
+    "rotation_median_deg": 0.06585435593180783,
+    "rotation_p95_deg": 0.3299538021893346,
+    "translation_unit": "unit_direction_L2",
+    "translation_median": 0.15864356770680307,
+    "translation_p95": 0.8825219632820281,
+    "rotation_below_reference_fraction": 0.99871432244793,
+    "translation_below_reference_fraction": 0.8600463082068434
+  },
+  {
+    "method": "Known-R 2pt",
+    "rotation_frames": 3889,
+    "direction_or_metric_frames": 3887,
+    "rotation_median_deg": 0.0,
+    "rotation_p95_deg": 2.091309789151873e-06,
+    "translation_unit": "unit_direction_L2",
+    "translation_median": 0.05380607604238481,
+    "translation_p95": 0.35095050804663386,
+    "rotation_below_reference_fraction": 1.0,
+    "translation_below_reference_fraction": 0.7211216876768716
+  },
+  {
+    "method": "Arun RGB-D",
+    "rotation_frames": 3889,
+    "direction_or_metric_frames": 3887,
+    "rotation_median_deg": 0.016523291533466416,
+    "rotation_p95_deg": 0.04545765694029889,
+    "translation_unit": "m",
+    "translation_median": 0.002494564310780742,
+    "translation_p95": 0.01117773063605739,
+    "rotation_below_reference_fraction": 0.9971715093854461,
+    "translation_below_reference_fraction": 1.0,
+    "translation_reference_note": "0.1 m is descriptive only; not a claim of meeting normalized 0.1 direction expectation"
+  }
+]

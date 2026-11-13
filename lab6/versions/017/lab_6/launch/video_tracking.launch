@@ -1,0 +1,17 @@
+<launch>
+  <arg name="node_name" default="lab_6"/>
+  <arg name="pose_estimator" default="1"/>
+  <arg name="output_dir"/>
+  <arg name="input_ns" default="/office_input"/>
+  <!-- Reproduce with the acknowledged feeder: timestamps and interpolated GT match the full reference. -->
+  <node pkg="lab_6" type="pose_estimation" name="$(arg node_name)" output="screen" required="true">
+    <param name="method" value="$(arg pose_estimator)" type="int"/>
+    <param name="output_dir" value="$(arg output_dir)"/>
+    <param name="visualization_gt_scale" value="true"/>
+    <rosparam param="T_body_camera">[0,0,1,0,-1,0,0,0.05,0,-1,0,0,0,0,0,1]</rosparam>
+    <remap from="~rgb" to="$(arg input_ns)/rgb"/>
+    <remap from="~depth" to="$(arg input_ns)/depth"/>
+    <remap from="~ground_truth" to="$(arg input_ns)/ground_truth"/>
+    <remap from="~camera_info" to="$(arg input_ns)/camera_info"/>
+  </node>
+</launch>

@@ -1,0 +1,10 @@
+data/
+downloads/
+results/
+versions/*/workspace/
+versions/*/build/
+__pycache__/
+*.pyc
+*.bag
+*.bag.active
+*.log

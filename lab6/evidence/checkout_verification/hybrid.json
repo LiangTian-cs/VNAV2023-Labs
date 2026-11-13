@@ -1,0 +1,45 @@
+{
+  "pass_checks": true,
+  "frames": 120,
+  "pairs": 119,
+  "locked_estimator_unchanged": true,
+  "exact_bearing_hashes_match013": true,
+  "stamps_no_drops_reordering": true,
+  "max_absolute_difference": {
+    "initializer_matrix": 0.0,
+    "reference_relative_matrix": 0.0,
+    "reference_world_matrix": 0.0,
+    "independent_translation_error": 1.9481638524609934e-13,
+    "independent_world_matrix": 3.552713678800501e-15
+  },
+  "measured_frames_per_second": 9.916405089071903,
+  "frontend_profile": {
+    "sift_s": {
+      "median_ms": 33.038485795259476,
+      "p95_ms": 34.668655693531036
+    },
+    "match_s": {
+      "median_ms": 14.707457274198532,
+      "p95_ms": 16.434211656451225
+    },
+    "legacy_s": {
+      "median_ms": 22.936802357435226,
+      "p95_ms": 50.265384837985025
+    },
+    "frontend_s": {
+      "median_ms": 71.01166993379593,
+      "p95_ms": 101.50464586913586
+    }
+  },
+  "nonconverged": 0,
+  "latency_seconds": {
+    "median": 0.6096375584602356,
+    "p95": 0.7050355400890111,
+    "max": 0.7453428134322166
+  },
+  "send_lateness_seconds": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  }
+}

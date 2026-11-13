@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "checked_relative_outputs": 15556,
+  "checked_absolute_outputs": 15556,
+  "max_absolute_disagreement": {
+    "rotation_chordal": 1.2490206620562979e-15,
+    "rotation_rad": 6.322027276634106e-08,
+    "translation_error": 8.481215729716496e-12,
+    "world_pose_matrix": 1.4210854715202004e-14
+  },
+  "rgb_depth_pairs": 3890,
+  "gt_interpolation_max_bracket_ns": 5000001,
+  "note": "This verifies computed errors and message composition, not a universal accuracy threshold."
+}

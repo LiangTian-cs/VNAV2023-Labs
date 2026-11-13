@@ -1,0 +1,11 @@
+{
+  "pass_checks": true,
+  "frames": 120,
+  "methods": 4,
+  "actual_ros_messages_checked": 952,
+  "no_drops_or_rejections": true,
+  "max_csv_difference": 0.0,
+  "max_pose_matrix_difference": 0.0,
+  "algorithm_headers_identical_to008": true,
+  "scope": "launch-driven prefix; existing full008 evidence is reused, not a claim of full017 replay"
+}

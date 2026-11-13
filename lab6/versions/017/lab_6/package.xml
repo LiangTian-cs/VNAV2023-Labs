@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>lab_6</name><version>0.1.0</version>
+  <description>VNAV2023 Lab6 isolated course delivery, validated OpenGV core with supplied SIFT frontend.</description>
+  <maintainer email="student@example.invalid">VNAV student</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>roscpp</depend><depend>rospy</depend><depend>cv_bridge</depend><depend>message_filters</depend>
+  <depend>sensor_msgs</depend><depend>nav_msgs</depend><depend>geometry_msgs</depend><depend>std_msgs</depend><depend>opengv</depend>
+  <build_depend>eigen</build_depend><build_depend>opencv4</build_depend>
+  <exec_depend>roslaunch</exec_depend>
+</package>

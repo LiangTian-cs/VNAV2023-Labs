@@ -1,0 +1,9 @@
+{
+  "source_four_methods": "/root/autodl-tmp/vnav2023/lab5/results/git-publish-Bo3tnv/repo/lab6/evidence/office_four_methods",
+  "source_hybrid": "/root/autodl-tmp/vnav2023/lab5/results/git-publish-Bo3tnv/repo/lab6/evidence/hybrid_full",
+  "no_new_estimation": true,
+  "frames": 3890,
+  "pairs": 3889,
+  "direction_statistic_baseline_min_m": 0.001,
+  "excluded_from_direction_statistics_only": 2
+}

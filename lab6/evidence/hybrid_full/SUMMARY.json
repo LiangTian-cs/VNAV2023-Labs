@@ -1,0 +1,71 @@
+{
+  "output": "/root/autodl-tmp/vnav2023/lab6/results/office-speed015-full-oopdfdbc",
+  "success": true,
+  "input_bag": "/root/autodl-tmp/vnav2023/lab6/data/office_ros1/office.bag",
+  "workers": 4,
+  "window": 8,
+  "rate": 0,
+  "requested_limit": 0,
+  "source_sha256": {
+    "shared_frontend.cpp": "b524124030a860c7fd22a8f559c83774dab631339fde0a19c506d7491257e071",
+    "eightpoint_refit.hpp": "652c7030160539c10f8f6d8a2e8719c609553c6a40756a9096912cf649bbe809",
+    "model_quality.hpp": "edcdc972b55ee996fddb167a60b954bf542814f32f5932930fdb0ba72fe9d522",
+    "refine_matches.hpp": "9e91f2727a5d18d6ae4487a35256a9eed80b950c3f2387921bd4b43a4079372c",
+    "solver.hpp": "b7aa4130e253c8758e50c5bf5461845efa5c277b0805e4f365185ed36b23f7c5",
+    "analyze_run.py": "40138ca0fd250498b495a2487943c1be717817ab5a042d542c66b0c18db36d7e",
+    "backend_node.py": "94431523c85ea337850d851c52bbffce088fd510a89de490ea60378653401765",
+    "office_inputs.py": "99e3564f58f724455d614730395514e6b00fa9e4a312412f08ce6f8f4dc5b83d",
+    "robust_pose.py": "be540aad19fee25e3ddc6a52064958bd8a280a28eb7cf0f27344a1ad39b450ba",
+    "run_ros.py": "ad98ab147ae43f41804d14bfad26d61b3397d3bab0b071631596f6b4f5b57821",
+    "verify_ros.py": "876cc6d48960c18000f00f9d5c3860773c819efa9a9c247ea5231ab9a600eca2",
+    "build.sh": "3b8cce57c5e4818a2293383947560698c50e0a24e25298ac754b246123c44253",
+    "run.sh": "e37c09af0dfbcb100ca9bca0bdc05a329b913fcb33b5854fd729b91b335a35bf",
+    "MODEL_LOCK.json": "a27dabc79bd81254e9784612122149dfa7b3426b0c21ba7fd2038e51f42fb7f0",
+    "check_sift.cpp": "66b66638676e1251c7ed04d50b9fa52698437408f94ea8204ede560c8f23fc81",
+    "worker.py": "871855e25bd111377bc638cf2636c8c0efb7d64a42ef99b44b45fe354be161be",
+    "fast_backend.py": "2bc9849559a70d8f9d3554fe85ca7523672b02c17943e78f0aa3a72fd467c054",
+    "VERSION.md": "e07f6cec48d6276645dcea981918321933cecae8332ae92c98d06cd82b1ec09b",
+    "run_fast.py": "e3268281a491dff72b1a5804212e91676a82de61ed02e2e6f98a54011a6af140",
+    "verify_fast.py": "bef830f922e9f40998342fb27506e19feeb6eb8d70808b11854edcae60258d8c",
+    "lab5_frontend/feature_tracker.h": "d2844736210766fb61916d70f2a6dd484bd2de8a5f3d2152771b0308bfea9d1e",
+    "lab5_frontend/sift_feature_tracker.h": "62c6562c5730d6c35cbcf6a057deb61d68ac2e1d574e693975ab9bce37a5849c",
+    "lab5_frontend/sift_solution.cpp": "0f552c8be605ca2be833df024e7d95a9475953331aedfc85fa32fdb05be554d7"
+  },
+  "startup_seconds": 12.574270233511925,
+  "processed_frames": 3890,
+  "full_sequence": true,
+  "elapsed_seconds": 226.75647943466902,
+  "frames_per_second": 17.154967345137102,
+  "source_seconds": 236.950020001,
+  "relative_messages": 3889,
+  "world_messages": 3889,
+  "latency_seconds": {
+    "median": 0.4441078193485737,
+    "p95": 0.6616032183170318,
+    "max": 0.8893205560743809
+  },
+  "send_lateness_seconds": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "converged": 3889,
+  "translation": {
+    "all_pairs": {
+      "n": 3889,
+      "median": 0.030443099239901218,
+      "mean": 0.07483363872174799,
+      "p95": 0.2560738742152283,
+      "max": 1.8888235144547278,
+      "over90deg": 7
+    },
+    "baseline_ge_1mm": {
+      "n": 3887,
+      "median": 0.03040554940770089,
+      "mean": 0.07434114279238116,
+      "p95": 0.2551604251952488,
+      "max": 1.8888235144547278,
+      "over90deg": 7
+    }
+  }
+}
