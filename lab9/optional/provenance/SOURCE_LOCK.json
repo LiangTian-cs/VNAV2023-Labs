@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/tum-vision/LDSO.git",
+  "commit": "9b0c48cfd3b3ee95a8dbf1aef2371ed4fca6f81a",
+  "commit_date": "2020-05-15",
+  "vocabulary": {
+    "official_git_blob": "04c01796f522839d953ad9c0a2aece8a5d5fd5b2",
+    "sha256": "0cbd4c6a210d095613e04d7f928ae89920bf9ae24b482875151e10b3968a1b10",
+    "origin": "Converted existing standard ORBvoc.txt with bundled DBoW3; byte-identical to pinned official LDSO vocabulary"
+  },
+  "patch_sha256": "38f782870f325eae31c640833a277b8adf0ac3cbfe21254e8c2269a67f3db06a",
+  "compiler": "g++ 11.4.0",
+  "cmake": "3.22.1",
+  "reused_prefixes": [
+    "lab9/prefixes/orbslam",
+    "lab9/prefixes/kimera"
+  ]
+}

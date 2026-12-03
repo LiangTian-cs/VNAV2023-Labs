@@ -1,0 +1,56 @@
+{
+  "policy": "Same observed LDSO keyframe timestamps; linear position interpolation and quaternion SLERP for GT/ORB/Kimera; maximum bracketing gap 0.5 s. Each alignment refitted on identical timestamps. Not a uniform-time evaluation or claim of all-frame pose accuracy.",
+  "accepted_times": 685,
+  "native_ldso_common_times": 685,
+  "common_window_s": [
+    1403636582.3135555,
+    1403636762.7435555
+  ],
+  "results": {
+    "orbslam": {
+      "poses": 685,
+      "ate_m": {
+        "rmse": 0.04582337349597029,
+        "mean": 0.04271173572104296,
+        "median": 0.0468382614846592,
+        "std": 0.016597867039079905,
+        "min": 0.004770345427411146,
+        "max": 0.07876351057467501,
+        "sse": 1.4383503676075668
+      },
+      "rotation_rmse_deg": 1.3666541759173931,
+      "scale": 1.0,
+      "alignment": "SE3"
+    },
+    "kimera": {
+      "poses": 685,
+      "ate_m": {
+        "rmse": 0.2512601497273421,
+        "mean": 0.20909476720502662,
+        "median": 0.1848721854688745,
+        "std": 0.1393235126189477,
+        "min": 0.05047846842361203,
+        "max": 0.6941425598625223,
+        "sse": 43.245189046089365
+      },
+      "rotation_rmse_deg": 2.7054173338108676,
+      "scale": 1.0,
+      "alignment": "SE3"
+    },
+    "ldso": {
+      "poses": 685,
+      "ate_m": {
+        "rmse": 0.022105062841189366,
+        "mean": 0.019688503736598813,
+        "median": 0.01800495595470047,
+        "std": 0.010049707648825684,
+        "min": 0.0004932921479857879,
+        "max": 0.050808444114539435,
+        "sse": 0.3347141552008576
+      },
+      "rotation_rmse_deg": 1.3598947763070381,
+      "scale": 1.5626014305179172,
+      "alignment": "Sim3"
+    }
+  }
+}

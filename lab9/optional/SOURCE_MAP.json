@@ -1,0 +1,207 @@
+{
+  "scripts/run_ldso.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/run_ldso.py",
+    "source_sha256": "0989c648d3d7bfa1b43d46ba864eb2ba68f3d856135ad7d6be5185db7f063e24",
+    "packaging_changes": "Explicit VNAV root, vocabulary and new output directory; relative runtime.txt name. LDSO command, settings and evidence logic unchanged."
+  },
+  "scripts/evaluate_three.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluate_three.py",
+    "source_sha256": "aca3f86f7baba221a7bb1509d0d50fa31650e7da8db2e3e2bf053995e5204e2d",
+    "packaging_changes": "Only package-relative inputs and explicit output CLI; runtime.log renamed runtime.txt byte-identically. Numerical algorithm unchanged. New verification output is saved beside evaluation output instead of rewriting input evidence."
+  },
+  "scripts/common_samples.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/common_samples.py",
+    "source_sha256": "c861748cc42200748ceea23cbd15e193fdeb8eb378e8783c889ef1d81c370ae0",
+    "packaging_changes": "Package-relative inputs and explicit output CLI only; interpolation, sampling and alignment unchanged."
+  },
+  "scripts/verify_elimination.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/theory/verify_elimination.py",
+    "source_sha256": "9564efb76cc935713cb9ab280448332e8396f83f1b06c4eb2c1f7c49b13adcac",
+    "packaging_changes": "Explicit non-overwriting output path only; same seed and all 60 checks."
+  },
+  "scripts/convert_vocab.cc": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/build/convert_vocab.cc",
+    "source_sha256": "76c8b975025f5023892eb6b59a1b1df12695c7caa6154659eb39c89976ea990e",
+    "packaging_changes": false
+  },
+  "patches/001_compat_and_run_evidence.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/patches/001_compat_and_run_evidence.patch",
+    "source_sha256": "38f782870f325eae31c640833a277b8adf0ac3cbfe21254e8c2269a67f3db06a",
+    "packaging_changes": false
+  },
+  "provenance/SOURCE_LOCK.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/sources/SOURCE_LOCK.json",
+    "source_sha256": "d8d80f4d7d5b8db4944b035586fb845175a898d85b20db122f5e1972d3bbcbdc",
+    "packaging_changes": false
+  },
+  "provenance/LDSO_LICENSE.txt": {
+    "source": "/root/autodl-tmp/vnav2023/third_party/lab9/ldso/LDSO-code/LICENSE.txt",
+    "source_sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704",
+    "packaging_changes": false
+  },
+  "config/cam0_sensor.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy/mav0/cam0/sensor.yaml",
+    "source_sha256": "191748edddda5d1368188f5b0a3c4bed6c48842c178ef9d83c50cba17d66e819",
+    "packaging_changes": false
+  },
+  "config/LDSO_EUROC.txt": {
+    "source": "/root/autodl-tmp/vnav2023/third_party/lab9/ldso/LDSO-code/examples/EUROC/EUROC.txt",
+    "source_sha256": "f63cfaf6f5a466e5219e1e8062ace0a537b762709e7f67ae2bb995e105f68b4f",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/EVALUATION.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/EVALUATION.json",
+    "source_sha256": "30c01b1b9a4c6d69d5ae3c10fa55a310e55d2c4221ab39a2d77021cece506d4c",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/THREE_SYSTEMS_ALIGNED.png": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/THREE_SYSTEMS_ALIGNED.png",
+    "source_sha256": "25506e750ee1e282c671feef34b5bcf114a3070a64a9046404464dbe2af5954f",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/THREE_SYSTEMS_ERRORS.png": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/THREE_SYSTEMS_ERRORS.png",
+    "source_sha256": "df325bea0625a019c413adfa8991ce99fed85310bb932d1d601304785b68bcba",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/THREE_SYSTEMS_RAW.png": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/THREE_SYSTEMS_RAW.png",
+    "source_sha256": "ea0c25f1d4c5e080edb4bc43a2d71e2a90fe88217d22dd8a6fa4e38b33854fbc",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/groundtruth_cam0_raw.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/groundtruth_cam0_raw.tum",
+    "source_sha256": "97b49aa5ee4481aecfefacc4e9d0172bd800f8986e9843665cb2894b3e372b39",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/kimera_cam0_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/kimera_cam0_aligned.tum",
+    "source_sha256": "b70a58e64e2b221901229ef9ebf77782c8f395761a2708be6e19dd9dd037fa81",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/kimera_cam0_raw.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/kimera_cam0_raw.tum",
+    "source_sha256": "ba7ae26f02892eb60d29fb884496b7cd0049663d2858fda3928eed7491c52e53",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/kimera_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/kimera_errors.csv",
+    "source_sha256": "9c64053ad94fc519b0044899c3059928ad4eb60029734f3c1696de777f66b0e3",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/ldso_cam0_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/ldso_cam0_aligned.tum",
+    "source_sha256": "a9224593d2abc9bdd3cf7c4c5c288509af707c0e380812537affa6bbd9aecc69",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/ldso_cam0_raw.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/ldso_cam0_raw.tum",
+    "source_sha256": "8e3a81e4b14c3c97e52b54a3b14f4bb09ecd35b695f7bbd33cfe383bb796fdcb",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/ldso_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/ldso_errors.csv",
+    "source_sha256": "b2a360643879f457078daf4c1b283c612f6aae2777e196a08303a627a0256402",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/orbslam_cam0_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/orbslam_cam0_aligned.tum",
+    "source_sha256": "a0626777049d41d1f7da641117d9e5dbd4ad38cfafab733c3b023c86528a7014",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/orbslam_cam0_raw.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/orbslam_cam0_raw.tum",
+    "source_sha256": "76425e936d73cb4eeacfae8d3de665e456812511a7219a66dfaa311fe54eacc4",
+    "packaging_changes": false
+  },
+  "results/evaluation/001_full/orbslam_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/001_full/orbslam_errors.csv",
+    "source_sha256": "70619c31d4c491df1141dcb5d1c3e24d546e2250f201cb9041798d5143ddfe13",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/EVALUATION.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/EVALUATION.json",
+    "source_sha256": "3cdf0db54ff0d8e65b09ef45a2874f5d7056803ded32c89d733f781c4bf4f411",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/groundtruth.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/groundtruth.tum",
+    "source_sha256": "bd0998e7cebd55571cbe2e93be01d138c724046e0a626f1557931e0883467d6f",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/kimera_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/kimera_aligned.tum",
+    "source_sha256": "ddfef25c71616e3cdc7f329819a3beee9f66277194a09712a2bbbc6b3578d110",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/kimera_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/kimera_errors.csv",
+    "source_sha256": "aae8beaa1d3c306600b9810a471b40c2cfe909a8ef10ead2900397a3ebc59eb7",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/ldso_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/ldso_aligned.tum",
+    "source_sha256": "d4c22c4b1e8136de797cfdb931589544e9cdd63568eca01abe2c080f34ae6450",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/ldso_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/ldso_errors.csv",
+    "source_sha256": "61710b0542b8579a5208aa1b0239dde21e4d7c6b08b18821516d81344f459077",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/orbslam_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/orbslam_aligned.tum",
+    "source_sha256": "54e9777622e2004587d9acde5b63ebaee8dd341cb196bad49bbe45c8834e3482",
+    "packaging_changes": false
+  },
+  "results/evaluation/common_samples/orbslam_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/evaluation/common_samples/orbslam_errors.csv",
+    "source_sha256": "82399b2ee837ff7e7bb23cd7032e0a2c6497bee76994eea9840ad547b0814496",
+    "packaging_changes": false
+  },
+  "results/ldso/results.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/results.txt",
+    "source_sha256": "7fd31dfa9fb75db456ccc8db6c4057f8807ac473bd7fb85b2236d3f5b501e722",
+    "packaging_changes": false
+  },
+  "results/ldso/results.txt.noloop": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/results.txt.noloop",
+    "source_sha256": "424cfedccd9e735a484117e69172c5223c0b1c58b049cb6bc7c923f95c45c782",
+    "packaging_changes": false
+  },
+  "results/ldso/RUN.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/RUN.json",
+    "source_sha256": "803da3816904f91d9b159c404d97b2b22f767b1702cd76a908dedd40ca82918a",
+    "packaging_changes": false
+  },
+  "results/ldso/VERIFICATION.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/VERIFICATION.json",
+    "source_sha256": "e59732acaeea55fc8b8845ecbcca9e4f787a4aa747ae36599594783efb0b613a",
+    "packaging_changes": false
+  },
+  "results/ldso/runtime.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/runtime.log",
+    "source_sha256": "3cf677270b6e1dde632fe815679f323b6cdedd15864c19bdfb72a9653730921f",
+    "packaging_changes": false
+  },
+  "results/d5/D5_NUMERICAL_CHECK.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/theory/D5_NUMERICAL_CHECK.json",
+    "source_sha256": "91808d7249777498d638cf7f35680ca9ed403e604cd9fca64a6d2bc117b7146d",
+    "packaging_changes": false
+  },
+  "README.md": {
+    "source": null,
+    "source_sha256": null,
+    "packaging_changes": "New package usage/build/verification file; not an original algorithm result"
+  },
+  "scripts/build_ldso.sh": {
+    "source": null,
+    "source_sha256": null,
+    "packaging_changes": "New package usage/build/verification file; not an original algorithm result"
+  },
+  "scripts/verify_results.py": {
+    "source": null,
+    "source_sha256": null,
+    "packaging_changes": "New package usage/build/verification file; not an original algorithm result"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "EXITED",
+  "command": [
+    "/root/autodl-tmp/vnav2023/third_party/lab9/ldso/LDSO-code/bin/run_dso_euroc",
+    "preset=0",
+    "nogui=1",
+    "loopclosing=1",
+    "mode=1",
+    "files=/root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy/mav0/cam0",
+    "output=/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/results.txt",
+    "start=0",
+    "end=100000"
+  ],
+  "cwd": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full",
+  "source_commit": "9b0c48cfd3b3ee95a8dbf1aef2371ed4fca6f81a",
+  "binary_sha256": "ce022a60af19697b6150640775a82b12755675f2937a678ba60b044b37f71261",
+  "vocabulary_sha256": "0cbd4c6a210d095613e04d7f928ae89920bf9ae24b482875151e10b3968a1b10",
+  "official_vocabulary_git_blob": "04c01796f522839d953ad9c0a2aece8a5d5fd5b2",
+  "dataset_csv_sha256": "62db628a8e6358f43df81e66ddb4597ab40b19a10f3d6cd80cc04d590b5adb12",
+  "input_image_entries": 3682,
+  "started_utc": "2026-12-03T11:14:00.840384+00:00",
+  "returncode": 0,
+  "elapsed_wall_s": 156.80169712472707,
+  "finished_utc": "2026-12-03T11:16:37.642305+00:00"
+}

@@ -1,0 +1,234 @@
+{
+  "scope": "NATIVE_FULL_SEQUENCE_COMPARISON_NOT_DOCKER_OR_GUI_ACCEPTANCE",
+  "evo_version": "v1.23.1",
+  "common_window_s": [
+    1403636582.3135555,
+    1403636762.7435555
+  ],
+  "duration_s": 180.4300000667572,
+  "T_BC": [
+    [
+      0.0148655429818,
+      -0.999880929698,
+      0.00414029679422,
+      -0.0216401454975
+    ],
+    [
+      0.999557249008,
+      0.0149672133247,
+      0.025715529948,
+      -0.064676986768
+    ],
+    [
+      -0.0257744366974,
+      0.00375618835797,
+      0.999660727178,
+      0.00981073058949
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "extrinsics_source": "/root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy/mav0/cam0/sensor.yaml",
+  "frame_policy": "Metric world-body poses composed with calibrated T_BC; LDSO exports Twc. Sim3 applied to LDSO camera poses only; no metric lever arm applied in its unscaled coordinates.",
+  "metadata": {
+    "orbslam": {
+      "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/orbslam.tum",
+      "sha256": "7c8a76f9e415f7b01961f15df33b9acf524946e5c7d54071f6bd5eb80cb0f80e",
+      "poses": 3678,
+      "source_frame": "body",
+      "comparison_frame": "cam0",
+      "scale_policy": "SE3_only_scale_1"
+    },
+    "kimera": {
+      "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/kimera.tum",
+      "sha256": "7c10123674d37e6aa2ff87d920f9ca1b4d9de498188fb5ff3e10dfc8921e8979",
+      "poses": 815,
+      "source_frame": "body",
+      "comparison_frame": "cam0",
+      "scale_policy": "SE3_only_scale_1"
+    },
+    "groundtruth": {
+      "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/groundtruth.tum",
+      "sha256": "f17bf6a47657291ff23dd2a319a52bb0dcabd9c9b76cce1311bef80d42cf10ce",
+      "poses": 36382,
+      "source_frame": "body",
+      "comparison_frame": "cam0",
+      "scale_policy": "SE3_only_scale_1"
+    },
+    "ldso": {
+      "source": "/root/autodl-tmp/vnav2023/lab9/experiments/003_optional_tasks/runs/001_full/results.txt",
+      "sha256": "7fd31dfa9fb75db456ccc8db6c4057f8807ac473bd7fb85b2236d3f5b501e722",
+      "poses": 711,
+      "source_frame": "cam0",
+      "comparison_frame": "cam0",
+      "quaternion_norm_error_max": 6.661338147750939e-16,
+      "scale_policy": "Sim3_required_monocular",
+      "output_type": "optimized keyframes, not all image poses"
+    }
+  },
+  "results": {
+    "orbslam": {
+      "associated_poses": 3609,
+      "ate_m": {
+        "rmse": 0.04387549977694851,
+        "mean": 0.04019221102251196,
+        "median": 0.04586291767404744,
+        "std": 0.017596751228532968,
+        "min": 0.0027121007660248836,
+        "max": 0.08362407675946847,
+        "sse": 6.947539665763324
+      },
+      "rotation_ape_deg": {
+        "rmse": 1.3633744776659023,
+        "max": 2.6378941517791317
+      },
+      "max_association_difference_s": 2.384185791015625e-07,
+      "alignment": {
+        "type": "SE3",
+        "scale": 1.0,
+        "R": [
+          [
+            -0.3029222877206773,
+            0.3261818126720499,
+            -0.8954571529023863
+          ],
+          [
+            0.15743106914977745,
+            0.9438223124509444,
+            0.29054242544955466
+          ],
+          [
+            0.9399220957443385,
+            -0.052961000762145015,
+            -0.337255965595633
+          ]
+        ],
+        "t": [
+          4.66038214333568,
+          -1.7372524085965568,
+          0.864319790148943
+        ]
+      },
+      "first_output_s": 1403636579.9635556,
+      "last_output_s": 1403636763.8135555,
+      "max_output_gap_s": 0.05000019073486328
+    },
+    "kimera": {
+      "associated_poses": 809,
+      "ate_m": {
+        "rmse": 0.24496103189123514,
+        "mean": 0.21128084830902696,
+        "median": 0.17578566130911866,
+        "std": 0.12396092240313736,
+        "min": 0.03734946108369051,
+        "max": 0.5688079180925014,
+        "sse": 48.54477888048194
+      },
+      "rotation_ape_deg": {
+        "rmse": 2.912367334515765,
+        "max": 4.328586884620323
+      },
+      "max_association_difference_s": 2.384185791015625e-07,
+      "alignment": {
+        "type": "SE3",
+        "scale": 1.0,
+        "R": [
+          [
+            0.9995733792960949,
+            -0.00540182574926829,
+            -0.028703304359606323
+          ],
+          [
+            0.005664160595030694,
+            0.9999428599155784,
+            0.00906610106980543
+          ],
+          [
+            0.02865269075216735,
+            -0.009224813408886421,
+            0.9995468603973662
+          ]
+        ],
+        "t": [
+          -0.2898150486730835,
+          -0.1473846712496516,
+          0.08032482784249707
+        ]
+      },
+      "first_output_s": 1403636582.3135555,
+      "last_output_s": 1403636763.7635555,
+      "max_output_gap_s": 5.0
+    },
+    "ldso": {
+      "associated_poses": 685,
+      "ate_m": {
+        "rmse": 0.022105696361839382,
+        "mean": 0.01968922884010007,
+        "median": 0.018005358167302473,
+        "std": 0.010049680558306842,
+        "min": 0.0004925354386155415,
+        "max": 0.050811076082524324,
+        "sse": 0.3347333409746596
+      },
+      "rotation_ape_deg": {
+        "rmse": 1.3598932482441237,
+        "max": 2.724990764645773
+      },
+      "max_association_difference_s": 4.5299530029296875e-06,
+      "alignment": {
+        "type": "Sim3",
+        "scale": 1.562601429190328,
+        "R": [
+          [
+            0.33420983101612317,
+            0.28572377586451,
+            -0.8981457079772198
+          ],
+          [
+            0.9418171607356635,
+            -0.13747744799527506,
+            0.30672526312079307
+          ],
+          [
+            -0.03583607952870933,
+            -0.9483996389700042,
+            -0.31504587000241435
+          ]
+        ],
+        "t": [
+          4.715205639772886,
+          -1.8653202405917995,
+          1.0257239451083942
+        ]
+      },
+      "first_output_s": 1403636579.76356,
+      "last_output_s": 1403636763.06356,
+      "max_output_gap_s": 24.299999952316284
+    }
+  },
+  "verification": {
+    "full_input_processed": true,
+    "planned": 3682,
+    "processed": 3682,
+    "last_input_index": 3681,
+    "dataset_images": 3682,
+    "lost": false,
+    "initialized": true,
+    "init_resets": 0,
+    "skip_frames": 0,
+    "returncode": 0,
+    "finite_output": true,
+    "monotonic_unique_timestamps": true
+  },
+  "limits": [
+    "LDSO monocular vs ORB stereo-inertial vs Kimera stereo VIO: unequal sensors, not a controlled algorithm-only ranking",
+    "Kimera use_lcd=0 and provided initialization, initial_k=50",
+    "Native/keyframe output sampling differs; APE is computed at native associated outputs, not a common equal-rate grid",
+    "Independent alignment fits use GT positions; no timestamp-offset tuning; nearest association <=5 ms",
+    "Existing baseline body-frame metrics remain unchanged; these new metrics use cam0 frame"
+  ]
+}

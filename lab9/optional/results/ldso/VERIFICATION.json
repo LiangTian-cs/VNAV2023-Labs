@@ -1,0 +1,14 @@
+{
+  "full_input_processed": true,
+  "planned": 3682,
+  "processed": 3682,
+  "last_input_index": 3681,
+  "dataset_images": 3682,
+  "lost": false,
+  "initialized": true,
+  "init_resets": 0,
+  "skip_frames": 0,
+  "returncode": 0,
+  "finite_output": true,
+  "monotonic_unique_timestamps": true
+}

@@ -26,7 +26,7 @@
 | ORB-SLAM3 | 0.04395567944 m | 1.364317° |
 | Kimera-VIO | 0.24379820736 m | 2.899549° |
 
-对齐分别拟合 SE3，尺度固定1，没有优化时间偏移。Kimera `use_lcd=0`、`initial_k=50`、`autoInitialize=0`；关键帧输出不能与ORB逐帧输出直接比较成功率。四元数归一化警告保留。此结果为原生运行证据，Docker镜像构建和选做LDSO未完成，不据此宣称全部课程评分项通过。
+对齐分别拟合 SE3，尺度固定1，没有优化时间偏移。Kimera `use_lcd=0`、`initial_k=50`、`autoInitialize=0`；关键帧输出不能与ORB逐帧输出直接比较成功率。四元数归一化警告保留。此结果为原生运行证据，Docker镜像构建仍未完成；本段为原始双系统基准记录。新增的完整原生LDSO与三系统比较见 `optional/`，不据此宣称全部课程评分项通过。
 
 ## 无数据集离线检查与重新评估
 
@@ -56,3 +56,7 @@ python lab9/scripts/run_baselines.py \
 本次打包验证复算了已有轨迹，没有重跑SLAM或修改源实验。`SOURCE_MAP.json` 标注了三个脚本的路径/命令行适配；时间关联、对齐和误差计算逻辑保留。
 
 课程来源：https://vnav.mit.edu/labs_2023/lab9/exercises.html 。上游仓库、版本及补丁来源见 `provenance/source-lock.txt`，数据来源和校验见 `provenance/dataset-manifest.txt`。本目录自有工作为集成、兼容、运行与评估，不冒称自行实现上游SLAM算法。
+
+## 选做补充材料
+
+新增 [optional/](optional/)：D7 官方 LDSO 的完整 MH_01_easy 运行、三系统原始/对齐轨迹与结果图，以及 D5 的60组数值验证程序和结果。该目录提供相同685个时间点、cam0参考点的补充评估；单目LDSO使用Sim3，ORB/Kimera保留SE3尺度1。D4理论答案、D5完整证明、PDF和实验报告按上传范围要求未提交。复算入口为 `python lab9/optional/scripts/verify_results.py`，详细运行指令见该目录README。历史基准轨迹与数值保持不变。

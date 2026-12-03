@@ -1,0 +1,68 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 7327661..ff02384 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -54,8 +54,8 @@ endif()
+ 
+ include_directories(
+         ${EIGEN3_INCLUDE_DIR}
+-        ${OpenCV_INCLUDE_DIR}
+-        ${Glog_INCLUDE_DIRS}
++        ${OpenCV_INCLUDE_DIRS}
++        ${GLOG_INCLUDE_DIRS}
+         ${Pangolin_INCLUDE_DIRS}
+ 
+         ${PROJECT_SOURCE_DIR}/include
+diff --git a/examples/run_dso_euroc.cc b/examples/run_dso_euroc.cc
+index b52e4f8..783c23c 100644
+--- a/examples/run_dso_euroc.cc
++++ b/examples/run_dso_euroc.cc
+@@ -331,6 +331,7 @@ int main(int argc, char **argv) {
+         double sInitializerOffset = 0;
+ 
+ 
++        int processedCount = 0, lastProcessed = -1;
+         for (int ii = 0; ii < (int) idsToPlay.size(); ii++) {
+ 
+             while (setting_pause == true) {
+@@ -367,7 +368,12 @@ int main(int argc, char **argv) {
+                     skipFrame = true;
+                 }
+             }
+-            if (!skipFrame) fullSystem->addActiveFrame(img, i);
++            if (!skipFrame) {
++                fullSystem->addActiveFrame(img, i);
++                ++processedCount; lastProcessed = i;
++                if (processedCount % 100 == 0)
++                    LOG(INFO) << "VNAV_PROGRESS processed=" << processedCount << " last_index=" << i;
++            }
+             delete img;
+ 
+             if (fullSystem->initFailed || setting_fullResetRequested) {
+@@ -392,6 +398,10 @@ int main(int argc, char **argv) {
+ 
+         }
+ 
++        LOG(INFO) << "VNAV_INPUT_SUMMARY planned=" << idsToPlay.size()
++                  << " processed=" << processedCount << " last_index=" << lastProcessed
++                  << " dataset_images=" << reader->getNumImages()
++                  << " lost=" << fullSystem->isLost << " initialized=" << fullSystem->initialized;
+         fullSystem->blockUntilMappingIsFinished();
+ 
+         clock_t ended = clock();
+diff --git a/thirdparty/DBoW3/src/BowVector.h b/thirdparty/DBoW3/src/BowVector.h
+index d8c17e0..fed5e79 100644
+--- a/thirdparty/DBoW3/src/BowVector.h
++++ b/thirdparty/DBoW3/src/BowVector.h
+@@ -10,6 +10,11 @@
+ #ifndef __D_T_BOW_VECTOR__
+ #define __D_T_BOW_VECTOR__
+ 
++#include <cstddef>
++#include <cstdint>
++#include <istream>
++#include <ostream>
++#include <string>
+ #include <map>
+ #include <vector>
+ #include "exports.h"
