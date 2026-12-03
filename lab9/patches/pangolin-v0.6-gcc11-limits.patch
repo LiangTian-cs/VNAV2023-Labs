@@ -1,0 +1,11 @@
+diff --git a/include/pangolin/gl/colour.h b/include/pangolin/gl/colour.h
+--- a/include/pangolin/gl/colour.h
++++ b/include/pangolin/gl/colour.h
+@@ -28,6 +28,7 @@
+ #pragma once
+ 
+ #include <cmath>
++#include <limits>
+ 
+ #include <stdexcept>
+ 

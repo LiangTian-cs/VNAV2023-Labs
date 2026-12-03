@@ -1,0 +1,55 @@
+{
+  "scope": "NATIVE_ISOLATED_NOT_DOCKER; MH01 mirror provenance retained in lab9/dataset-manifest.txt",
+  "commands": {
+    "orbslam": [
+      "/root/autodl-tmp/vnav2023/third_party/lab9/orbslam/ORB_SLAM3/Examples/Stereo-Inertial/stereo_inertial_euroc",
+      "/root/autodl-tmp/vnav2023/lab9/assets/vocabulary/ORBvoc.txt",
+      "/root/autodl-tmp/vnav2023/third_party/lab9/orbslam/ORB_SLAM3/Examples/Stereo-Inertial/EuRoC.yaml",
+      "/root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy",
+      "/root/autodl-tmp/vnav2023/third_party/lab9/orbslam/ORB_SLAM3/Examples/Stereo-Inertial/EuRoC_TimeStamps/MH01.txt"
+    ],
+    "kimera": [
+      "/root/autodl-tmp/vnav2023/lab9/build/kimera/Kimera-VIO/stereoVIOEuroc",
+      "--dataset_type=0",
+      "--dataset_path=/root/autodl-tmp/vnav2023/lab9/compat/kimera-dataset-v1",
+      "--initial_k=50",
+      "--final_k=10000",
+      "--params_folder_path=/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1",
+      "--use_lcd=0",
+      "--vocabulary_path=/root/autodl-tmp/vnav2023/lab9/assets/vocabulary/ORBvoc.yml",
+      "--flagfile=/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/stereoVIOEuroc.flags",
+      "--flagfile=/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/Mesher.flags",
+      "--flagfile=/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/VioBackend.flags",
+      "--flagfile=/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/RegularVioBackend.flags",
+      "--flagfile=/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/Visualizer3D.flags",
+      "--logtostderr=1",
+      "--colorlogtostderr=0",
+      "--log_prefix=1",
+      "--v=0",
+      "--vmodule=Pipeline*=00",
+      "--log_output=1",
+      "--log_euroc_gt_data=1",
+      "--save_frontend_images=0",
+      "--visualize_frontend_images=0",
+      "--visualize=false",
+      "--visualize_point_cloud=false",
+      "--viz_type=2",
+      "--output_path=/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/"
+    ]
+  },
+  "started_utc": "2026-10-22T15:19:23Z",
+  "source_lock": "MIT VNAV 2023 Lab 9 source lock\nCourse upstream commit: 7d234d8b3618f0090b61fc6551f3e582db116f9c\nDockerfile introduction: 4f4efc38182d7ef9aa2c12b441f300f874f13a64\nCutoff: 2023-11-01T12:46:13Z\n\nORB-SLAM3\nrepository: https://github.com/UZ-SLAMLab/ORB_SLAM3.git\nDockerfile ref: default branch (master), unpinned\nselected SHA: 4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4\ncommit date: 2022-02-10T08:26:50Z\nreason: latest commit reachable from master at or before the Dockerfile introduction cutoff\ncourse patch: CLEAN; orb_slam_course.patch applies, then orb_slam_headless.patch applies cleanly\n\nGTSAM\nrepository: https://github.com/borglab/gtsam.git\nDockerfile ref: branch 4.2\nselected SHA: 4f66a491ffc83cf092d0d818b11dc35135521612\ncommit date: 2023-09-04T02:21:18Z\nreason: latest commit reachable from branch 4.2 at or before the cutoff\ncourse patch: N/A\n\nOpenGV fork\nrepository: https://github.com/marcusabate/opengv.git\nDockerfile ref: default branch (master), unpinned\nselected SHA: 984e0d76a19e0afa9435f03adbc8aaccc9f92c23\ncommit date: 2022-08-25T18:35:54Z\nreason: latest commit reachable from master at or before the cutoff; commit adds the march-native patch used by the course Dockerfile\ncourse patch: N/A (repository contains march_native_disable.patch)\n\nDBoW2\nrepository: https://github.com/dorian3d/DBoW2.git\nDockerfile ref: default branch (master), unpinned\nselected SHA: 3924753db6145f12618e7de09b7e6b258db93c6e\ncommit date: 2020-05-12T14:09:09Z\nreason: latest commit reachable from master at or before the cutoff\ncourse patch: N/A\n\nKimera-RPGO\nrepository: https://github.com/MIT-SPARK/Kimera-RPGO.git\nDockerfile ref: default branch (master), unpinned\nselected SHA: 9e1bf93fac8d87e04bc1784ecb312c216dcd4fc9\ncommit date: 2023-07-25T15:32:30Z\nreason: latest commit reachable from master at or before the cutoff\ncourse patch: N/A\n\nKimera-VIO\nrepository: https://github.com/MIT-SPARK/Kimera-VIO.git\nDockerfile ref: feature/prerelease (deleted upstream)\nselected SHA: 0ddc132603b41033421b393736803c5a27a41ed4\ncommit date: 2023-10-27T13:44:03Z\nreason: last commit on the prerelease/v2-release lineage before the cutoff; next lineage commit is 9867d9cfc61406d94a80e3e85d1eb23281551305 dated 2023-11-13. The lineage is preserved by merged PR #220.\ncourse patch: N/A\n\nORB fixed stack\nOpenCV 4.4.0 tag commit: c3bb57afeaf030f10939204d48d7c2a3842f4293 (2020-07-17 tag)\nPangolin v0.6 tag commit: dd801d244db3a8e27b7fe8020cd751404aa818fd (2021-04-23 tag)\nEigen 3.3.7 tag commit: cf794d3b741a6278df169e58461f8529f43bce5d\nGLEW 2.2.0 tag commit: 9fb23c3e61cbd2d581e33ff7d8579b572b38ee26\n",
+  "executables": {
+    "orbslam": "1774442b123a026cea12bdc543d471f919e1dd73771a849cd99fbdfc53956e5e",
+    "kimera": "9b3f59d85251e05b58b84f1abf2ad8b482a9aaf2fdc356965b915a6922a39c43"
+  },
+  "pids": {
+    "orbslam": 919459,
+    "kimera": 919460
+  },
+  "returncodes": {
+    "orbslam": 0,
+    "kimera": 0
+  },
+  "wall_s": 661.0738047994673
+}

@@ -1,0 +1,35 @@
+EuRoC sequence: MH_01_easy
+source URL: https://huggingface.co/datasets/GlowBond/EuRoC_MAV_Dataset/resolve/main/machine_hall.zip
+source metadata: https://huggingface.co/api/datasets/GlowBond/EuRoC_MAV_Dataset?blobs=true
+source type: THIRD_PARTY_MIRROR
+acquisition date: 2026-09-29
+outer archive filename: machine_hall.zip
+outer archive declared size: 12683729426 bytes
+outer archive LFS SHA256: 5ed7d07903f8d19b6c8808e2ae8a0872b281f6e34ef5497023b8ac58c3de0f6f
+selected outer member: machine_hall/MH_01_easy/MH_01_easy.zip
+selected outer member compressed size: 1571131855 bytes
+selected outer member uncompressed size: 1571292346 bytes
+selected outer member CRC32: a1c54dd7
+transport archive filename: MH_01_easy.zip
+transport archive SHA256: 5f4ecbc563e7bf04950efab76fc3b14e126d4c91a1dd1134c33124fe18a4bfc6
+canonical sequence path: /root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy
+extracted size: 2678316909 bytes
+cam0 image count: 3682
+cam1 image count: 3682
+cam0 CSV data rows: 3682
+cam1 CSV data rows: 3682
+IMU data rows: 36820
+ground-truth data rows: 36382
+first camera timestamp: 1403636579763555584
+last camera timestamp: 1403636763813555456
+sequence duration: 184.049999872 seconds
+ORB MH01 timestamp file SHA256: 9354db11b423f7169eda7a3048d9594ee14572c6017e1439dee7861261b065fb
+ORB timestamp match result: PASS, all 3682 timestamps matched both cam0 and cam1
+PNG integrity result: PASS, all 7364 PNG files decoded; 752x480 grayscale; no zero-byte files
+IMU validation result: PASS, numeric and strictly monotonic; estimated 199.99999993 Hz; covers camera interval
+ground-truth validation result: PASS, 17 numeric columns and strictly monotonic; overlaps camera interval for 181.904999936 seconds
+calibration validation result: PASS, dataset camera intrinsics/resolution/rates match locked ORB and course Kimera parameters; IMU rate matches 200 Hz
+
+DATASET SOURCE IS A MIRROR.
+CONTENT VALIDATED AGAINST LOCKED ORB-SLAM3 MH01 TIMESTAMPS AND
+EUROC MH_01_EASY STRUCTURE.

@@ -1,0 +1,13 @@
+diff --git a/src/frontend/RgbdCamera.cpp b/src/frontend/RgbdCamera.cpp
+index 4cff070..e5299f0 100644
+--- a/src/frontend/RgbdCamera.cpp
++++ b/src/frontend/RgbdCamera.cpp
+@@ -13,6 +13,8 @@
+  */
+ 
+ #include "kimera-vio/frontend/RgbdCamera.h"
++
++#include <opencv2/viz/types.hpp>
+ 
+ #include "kimera-vio/frontend/Camera.h"
+ 

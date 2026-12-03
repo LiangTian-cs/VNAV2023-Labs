@@ -1,0 +1,29 @@
+{
+  "status": "NATIVE_BASELINE_PASS_WITH_WARNINGS",
+  "docker_completed": false,
+  "optional_ldso_completed": false,
+  "orb_poses": 3678,
+  "kimera_keyframes": 815,
+  "camera_frames": 3682,
+  "orb_timestamp_max_match_error_ns": 0,
+  "common_window_duration_s": 180.4300000667572,
+  "original_trajectories_unchanged": true,
+  "alignment": "SE3 scale1",
+  "kimera_quaternion_warning_preserved": true,
+  "owned_pids_still_present": {
+    "919459": false,
+    "919460": false
+  },
+  "evidence_json": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/EVALUATION.json",
+  "sha256": {
+    "run_baselines.py": "f1ec84a5f0e2784f47e87db8ae46caa5334657530b1a676d22de682ef60ec2ca",
+    "RUN.json": "c58ac265f063f55fe329f709351c5cf151ba940d817a82b0eaa70b2550c95d61",
+    "trajectory_io.py": "e8b1ce6342fdad0f9ffcb3cfee4964ec60c9b4b336fd5bc37c286aecb834cfa5",
+    "evaluate.py": "6fb72c17c3ade6bf560e2a274d103333ff7303c993ab9aec8698d54b56a3369c",
+    "trajectory_io_v2.py": "e640e9f0dad2e63cfc9cdfac13f2aa197c66d01265f5dccff92c639b7a4e3749",
+    "evaluate_v2.py": "db400653c7279898ac83afdb45de78f04ebf96b552f4c977a36c504629a22470",
+    "REPORT.md": "81a433305bdd68553ecde01a93aadbc482a673c7ad07892ade70bfece99e36fa",
+    "verify.py": "2488e162824b695a6e24b2870fa706bf9768cf0996e12306524f4e35e799ba92",
+    "VERSION.md": "a00cc830a8f424ec51959e615f14667bfa0e173b69a80a165318585291b76579"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "patches/kimera-vio-opencv-viz-include.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/patches/kimera-vio-opencv-viz-include.patch",
+    "source_sha256": "731721383b278f45cfd0f5809823b6d2e682402af4a936d1f46dc2e3369feaeb",
+    "packaging_changes": false
+  },
+  "patches/kimera-vio-opencv-viz3d-include.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/patches/kimera-vio-opencv-viz3d-include.patch",
+    "source_sha256": "ee2601d7338ae2cf377252c6e7dfa1a93e2263441dc7aec67868db14f3adf62a",
+    "packaging_changes": false
+  },
+  "patches/opengv-march-native-disable.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/patches/opengv-march-native-disable.patch",
+    "source_sha256": "81a804c22f69d495f740ee594336798b4ec3af812f79375025a867dd95b240a9",
+    "packaging_changes": false
+  },
+  "patches/orb_slam_course.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/patches/orb_slam_course.patch",
+    "source_sha256": "ce7b334d5b1e89e62f75b0a1a6873457607ddd781f130dcf17d27dfba6d896f3",
+    "packaging_changes": false
+  },
+  "patches/orb_slam_headless.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/patches/orb_slam_headless.patch",
+    "source_sha256": "fdb4d8ab208e96161aca50d1cc63ef9e7fbd3c2bd7d2a41409f3219ca51577ec",
+    "packaging_changes": false
+  },
+  "patches/pangolin-v0.6-gcc11-limits.patch": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/patches/pangolin-v0.6-gcc11-limits.patch",
+    "source_sha256": "70d7ec62aa673bc9e9f713adc5a3d6b1896135c4760863b9354d64b2403e002c",
+    "packaging_changes": false
+  },
+  "config/kimera/BackendParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/BackendParams.yaml",
+    "source_sha256": "ac21853b69bae5a71219fc88d6f2e9b5b29174b0797d9ae521ef963e17bb5edc",
+    "packaging_changes": false
+  },
+  "config/kimera/DisplayParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/DisplayParams.yaml",
+    "source_sha256": "1bd23036478a36ff1a4251b93a09ca1dc990fee7523e1a67ce54be6fc1a4370b",
+    "packaging_changes": false
+  },
+  "config/kimera/FrontendParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/FrontendParams.yaml",
+    "source_sha256": "1712020395043f952ee7bc21f7c32682dd8a0f815fb00a8567f4784dc1bfcb3c",
+    "packaging_changes": false
+  },
+  "config/kimera/ImuParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/ImuParams.yaml",
+    "source_sha256": "415a45e3006ca42d3f06c89fa2c2157ff1097921f77d1f4616e2a56f42e775fa",
+    "packaging_changes": false
+  },
+  "config/kimera/LcdParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/LcdParams.yaml",
+    "source_sha256": "5df8539ffd4f22405c7aef2b69b5169e2a522c42bc513b7d6a1301abaf3f8e65",
+    "packaging_changes": false
+  },
+  "config/kimera/LeftCameraParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/LeftCameraParams.yaml",
+    "source_sha256": "b686940745fd672624541f76dc092837367ef2fd5094bf03a6b80e6f08eece29",
+    "packaging_changes": false
+  },
+  "config/kimera/PipelineParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/PipelineParams.yaml",
+    "source_sha256": "d63737be85d4d92712ed140c3e2b2c16ae3579a28f5dd36e29a485776af5511c",
+    "packaging_changes": false
+  },
+  "config/kimera/RightCameraParams.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/RightCameraParams.yaml",
+    "source_sha256": "965eb11104941682ab5a463de0588111b41d3461559cf7a5f74feb08b27d6b8f",
+    "packaging_changes": false
+  },
+  "config/kimera/flags/Mesher.flags": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/Mesher.flags",
+    "source_sha256": "38290b6ea940149d74e3d14ad62c756d565f3ae4168bdd00c2557f169a617671",
+    "packaging_changes": false
+  },
+  "config/kimera/flags/RegularVioBackend.flags": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/RegularVioBackend.flags",
+    "source_sha256": "5d5691612b21556591389dc132854436849576e11391673bec48a041d5ed18ae",
+    "packaging_changes": false
+  },
+  "config/kimera/flags/VioBackend.flags": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/VioBackend.flags",
+    "source_sha256": "5d1a38f580b4f10f0225a4927e7962c02ec988f0e7e975ce22ffc2a21da75405",
+    "packaging_changes": false
+  },
+  "config/kimera/flags/Visualizer3D.flags": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/Visualizer3D.flags",
+    "source_sha256": "d9573989882599409aedc7e810573cd10b691b40f427cfac1fa54032471bbea4",
+    "packaging_changes": false
+  },
+  "config/kimera/flags/stereoVIOEuroc.flags": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/compat/kimera-params-v1/flags/stereoVIOEuroc.flags",
+    "source_sha256": "94ab1fa1aa93e355c6aa8da5cfcdec5cca1bb1bc3edb6789cbcc09b9d78afe01",
+    "packaging_changes": false
+  },
+  "config/orbslam/EuRoC.yaml": {
+    "source": "/root/autodl-tmp/vnav2023/third_party/lab9/orbslam/ORB_SLAM3/Examples/Stereo-Inertial/EuRoC.yaml",
+    "source_sha256": "299add56d7b997d60d67e4257efe79177ef797cd5dc1ad0163c8e00313ed47d3",
+    "packaging_changes": false
+  },
+  "config/orbslam/MH01.txt": {
+    "source": "/root/autodl-tmp/vnav2023/third_party/lab9/orbslam/ORB_SLAM3/Examples/Stereo-Inertial/EuRoC_TimeStamps/MH01.txt",
+    "source_sha256": "9354db11b423f7169eda7a3048d9594ee14572c6017e1439dee7861261b065fb",
+    "packaging_changes": false
+  },
+  "provenance/source-lock.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/source-lock.txt",
+    "source_sha256": "28f4155c33a6345ff62d93eaef279d2cb861fda88a35fabc2540bead1937877f",
+    "packaging_changes": false
+  },
+  "provenance/dataset-manifest.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/dataset-manifest.txt",
+    "source_sha256": "ef535dee1113dd68026fcaa47eded4cf9a0d9809b262897bbd0d8fd6b821a98f",
+    "packaging_changes": false
+  },
+  "results/baseline/RUN.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/RUN.json",
+    "source_sha256": "c58ac265f063f55fe329f709351c5cf151ba940d817a82b0eaa70b2550c95d61",
+    "packaging_changes": false
+  },
+  "results/baseline/VERIFICATION.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/VERIFICATION.json",
+    "source_sha256": "f66370f10299871e31456062bc102ec11f1283188550b5159075a00a85831572",
+    "packaging_changes": false
+  },
+  "results/baseline/orbslam/CameraTrajectory.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/orbslam/CameraTrajectory.txt",
+    "source_sha256": "6ee5d7c3b2649d86e44a5b3ded3ccc6d608b25b0a0f45d12015e5b6b0dac9bef",
+    "packaging_changes": false
+  },
+  "results/baseline/orbslam/KeyFrameTrajectory.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/orbslam/KeyFrameTrajectory.txt",
+    "source_sha256": "cebfc77c743c515ec06d924afd6fce1d83eadafac4b4f45fa3791ca80a9c9b5f",
+    "packaging_changes": false
+  },
+  "results/baseline/orbslam/runtime.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/orbslam/runtime.log",
+    "source_sha256": "4bdc97113fa779ff321e5aadd6df979c34fc2300cdf4cd9c8c83583018ff745c",
+    "packaging_changes": false
+  },
+  "results/baseline/kimera/traj_vio.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/traj_vio.csv",
+    "source_sha256": "9f46d2b5fef20db0c5030f9ea4fbc2f147cd9037767f303f502278f6627cbd48",
+    "packaging_changes": false
+  },
+  "results/baseline/kimera/runtime.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/runtime.log",
+    "source_sha256": "409322491db985cc5744339c3c76f1aeb931ff19ef14265aa478092315571801",
+    "packaging_changes": false
+  },
+  "results/baseline/kimera/StatisticsVIO.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/StatisticsVIO.csv",
+    "source_sha256": "3a2f0046e0b1d7724f3799ceffd5fb4606fb3fb7e8387f9d548a6714142542e5",
+    "packaging_changes": false
+  },
+  "results/baseline/kimera/output_frontend_stats.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/output_frontend_stats.csv",
+    "source_sha256": "7457207ef73b3223271ed244fafa6ad53c57cdc3fa4e6dc1971e2456a720c694",
+    "packaging_changes": false
+  },
+  "results/baseline/kimera/output_backendTiming.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/output_backendTiming.csv",
+    "source_sha256": "94474ec3b01c03da450746479e181793e18f4b5f29866bc87b5202ca7ba2e91a",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/ERRORS_ALIGNED.png": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/ERRORS_ALIGNED.png",
+    "source_sha256": "026621ce1ed823995a4ef62a1510c37bf162970953ace7f8b29b4fd835ca0ba8",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/EVALUATION.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/EVALUATION.json",
+    "source_sha256": "6dc778e6334e8caa41f0da014c31cf097cbca3b422a1a2554584d587c6e95f24",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/TRAJECTORIES_ALIGNED.png": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/TRAJECTORIES_ALIGNED.png",
+    "source_sha256": "315cd90bd62696ee2c1fcf60e07542b77c071caa5cbc2a9a005d1fe13417c6ee",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/TRAJECTORIES_RAW.png": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/TRAJECTORIES_RAW.png",
+    "source_sha256": "cc2d319ce14d1a33b5085b27c304bf761ddd7e252fb3be4cbeae2ce7f9c3987b",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/groundtruth.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/groundtruth.tum",
+    "source_sha256": "f17bf6a47657291ff23dd2a319a52bb0dcabd9c9b76cce1311bef80d42cf10ce",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/kimera.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/kimera.tum",
+    "source_sha256": "7c10123674d37e6aa2ff87d920f9ca1b4d9de498188fb5ff3e10dfc8921e8979",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/kimera_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/kimera_aligned.tum",
+    "source_sha256": "7db8d8c22ce6e1f6caa2b31caad02fe7719d6e2ca70756e70f37f7d953c963fb",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/kimera_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/kimera_errors.csv",
+    "source_sha256": "4a7c86e9dfb3daf02a5a4b978dfaf9d7818f5e6e7313d0e4e4bc9f02a92101ae",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/orbslam.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/orbslam.tum",
+    "source_sha256": "7c8a76f9e415f7b01961f15df33b9acf524946e5c7d54071f6bd5eb80cb0f80e",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/orbslam_aligned.tum": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/orbslam_aligned.tum",
+    "source_sha256": "6f572197bf4812fbd6557566133b837881720193564db9905840652fde3cb60e",
+    "packaging_changes": false
+  },
+  "results/baseline/evaluation/orbslam_errors.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/orbslam_errors.csv",
+    "source_sha256": "492f78428cc0fd7b679c81e3c365e3cd440829197985da6dec5ed143940b4899",
+    "packaging_changes": false
+  },
+  "scripts/run_baselines.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/run_baselines.py",
+    "source_sha256": "f1ec84a5f0e2784f47e87db8ae46caa5334657530b1a676d22de682ef60ec2ca",
+    "packaging_changes": "VNAV_ROOT override, explicit new --output directory, bundled pinned configs/source lock; solver commands/settings unchanged"
+  },
+  "scripts/trajectory_io.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/trajectory_io_v2.py",
+    "source_sha256": "e640e9f0dad2e63cfc9cdfac13f2aa197c66d01265f5dccff92c639b7a4e3749",
+    "packaging_changes": false
+  },
+  "scripts/evaluate.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluate_v2.py",
+    "source_sha256": "db400653c7279898ac83afdb45de78f04ebf96b552f4c977a36c504629a22470",
+    "packaging_changes": "Explicit --run-dir/--output-dir; bundled TUM GT supported for dataset-free reevaluation; numerical association/alignment/error code retained"
+  },
+  "results/baseline/input_camera_timestamps_ns.txt": {
+    "source": "/root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy/mav0/cam0/data.csv",
+    "source_sha256": "62db628a8e6358f43df81e66ddb4597ab40b19a10f3d6cd80cc04d590b5adb12",
+    "packaging_changes": "timestamps only, no images"
+  }
+}

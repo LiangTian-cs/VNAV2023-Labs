@@ -1,0 +1,12 @@
+diff --git a/include/kimera-vio/mesh/MeshOptimization.h b/include/kimera-vio/mesh/MeshOptimization.h
+index 6bedf90..c2fb8ec 100644
+--- a/include/kimera-vio/mesh/MeshOptimization.h
++++ b/include/kimera-vio/mesh/MeshOptimization.h
+@@ -20,6 +20,7 @@
+ #include <Eigen/Core>
+ 
+ #include <opencv2/opencv.hpp>
++#include <opencv2/viz.hpp>
+ 
+ #include <gtsam/geometry/Cal3_S2.h>
+ #include <gtsam/geometry/Pose3.h>

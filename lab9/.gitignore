@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+envs/
+build/
+install/
+prefixes/
+cache/
+tmp/
+reruns/
+*.bag
+*.bag.active
+*.pdf
+*.tex
+*.docx
+*.mp4

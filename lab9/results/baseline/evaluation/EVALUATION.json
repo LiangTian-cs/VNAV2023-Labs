@@ -1,0 +1,153 @@
+{
+  "scope": "NATIVE_FULL_SEQUENCE_NOT_DOCKER_ACCEPTANCE",
+  "evo_version": "v1.23.1",
+  "metadata": {
+    "orbslam": {
+      "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/orbslam/CameraTrajectory.txt",
+      "sha256": "6ee5d7c3b2649d86e44a5b3ded3ccc6d608b25b0a0f45d12015e5b6b0dac9bef",
+      "poses": 3678,
+      "first_s": 1403636579.9635556,
+      "last_s": 1403636763.8135555,
+      "duration_s": 183.84999990463257,
+      "max_gap_s": 0.05000019073486328,
+      "source_timestamp_unit": "ns",
+      "tum_timestamp_unit": "s",
+      "quaternion_norm_error_max": 1.1282427325731703e-07,
+      "quaternion_normalized": true,
+      "quaternion_warning": false,
+      "output": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/orbslam.tum"
+    },
+    "kimera": {
+      "source": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/kimera/traj_vio.csv",
+      "sha256": "9f46d2b5fef20db0c5030f9ea4fbc2f147cd9037767f303f502278f6627cbd48",
+      "poses": 815,
+      "first_s": 1403636582.3135555,
+      "last_s": 1403636763.7635555,
+      "duration_s": 181.45000004768372,
+      "max_gap_s": 5.0,
+      "source_timestamp_unit": "ns",
+      "tum_timestamp_unit": "s",
+      "quaternion_norm_error_max": 0.0023026068432656643,
+      "quaternion_normalized": true,
+      "quaternion_warning": true,
+      "output": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/kimera.tum"
+    },
+    "groundtruth": {
+      "source": "/root/autodl-tmp/vnav2023/datasets/vnav/MH_01_easy/mav0/state_groundtruth_estimate0/data.csv",
+      "sha256": "aae2d7c5684724c8afe364d2fd8499a6ed77a9169adf03736531f67d8e7b2117",
+      "poses": 36382,
+      "first_s": 1403636580.8385556,
+      "last_s": 1403636762.7435555,
+      "duration_s": 181.90499997138977,
+      "max_gap_s": 0.00500035285949707,
+      "source_timestamp_unit": "ns",
+      "tum_timestamp_unit": "s",
+      "quaternion_norm_error_max": 6.754059313407446e-05,
+      "quaternion_normalized": true,
+      "quaternion_warning": false,
+      "output": "/root/autodl-tmp/vnav2023/lab9/experiments/001_mh01_baseline/evaluation-wp6kr2vh/groundtruth.tum"
+    }
+  },
+  "common_window_s": [
+    1403636582.3135555,
+    1403636762.7435555
+  ],
+  "results": {
+    "orbslam": {
+      "associated_poses": 3609,
+      "association_max_diff_s": 0.005,
+      "actual_association_max_diff_s": 2.384185791015625e-07,
+      "ate_m": {
+        "rmse": 0.043955679441020815,
+        "mean": 0.04027754754886171,
+        "median": 0.04600734883688217,
+        "std": 0.017601730556140355,
+        "min": 0.0027882132404924505,
+        "max": 0.08231250926395332,
+        "sse": 6.9729552342345045
+      },
+      "rotation_ape_deg": {
+        "rmse": 1.3643172524452112,
+        "max": 2.6326023849537266
+      },
+      "alignment": {
+        "type": "SE3",
+        "scale": 1.0,
+        "R": [
+          [
+            -0.3029851672145552,
+            0.32610054221321094,
+            -0.8954654794106902
+          ],
+          [
+            0.1573719159794673,
+            0.9438531588959502,
+            0.29047425790091524
+          ],
+          [
+            0.939911734424525,
+            -0.05291172658669985,
+            -0.337292574304112
+          ]
+        ],
+        "t": [
+          4.660870170212824,
+          -1.7374439932840349,
+          0.8646762233959595
+        ]
+      }
+    },
+    "kimera": {
+      "associated_poses": 809,
+      "association_max_diff_s": 0.005,
+      "actual_association_max_diff_s": 2.384185791015625e-07,
+      "ate_m": {
+        "rmse": 0.24379820736323948,
+        "mean": 0.21026474843697004,
+        "median": 0.17487637325122773,
+        "std": 0.12339490053590876,
+        "min": 0.03800189784106624,
+        "max": 0.5670339460128603,
+        "sse": 48.084990824045065
+      },
+      "rotation_ape_deg": {
+        "rmse": 2.899549352939884,
+        "max": 4.314690150451432
+      },
+      "alignment": {
+        "type": "SE3",
+        "scale": 1.0,
+        "R": [
+          [
+            0.9995802287166339,
+            -0.005372602704637328,
+            -0.02846930801722229
+          ],
+          [
+            0.005636764367554399,
+            0.9999417300207147,
+            0.00920670682949416
+          ],
+          [
+            0.02841818513322118,
+            -0.009363316899353174,
+            0.9995522672928995
+          ]
+        ],
+        "t": [
+          -0.28863502797167984,
+          -0.1470548514412564,
+          0.07930575143985841
+        ]
+      }
+    }
+  },
+  "body_frames": "ORB inertial SaveTrajectoryEuRoC emits Twb; Kimera logs W_State_Blkf_.pose_; EuRoC GT is body frame",
+  "limits": [
+    "Kimera use_lcd=0: VIO, not loop-closing SLAM",
+    "Kimera starts initial_k=50 using existing provided initialization settings",
+    "Ground truth association nearest within5ms, no time offset optimization",
+    "SE3 alignment fitted independently, no scale correction; different output/keyframe rates",
+    "Docker rubric item not completed; LDSO optional not attempted"
+  ]
+}

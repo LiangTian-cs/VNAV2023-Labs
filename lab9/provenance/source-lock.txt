@@ -1,0 +1,58 @@
+MIT VNAV 2023 Lab 9 source lock
+Course upstream commit: 7d234d8b3618f0090b61fc6551f3e582db116f9c
+Dockerfile introduction: 4f4efc38182d7ef9aa2c12b441f300f874f13a64
+Cutoff: 2023-11-01T12:46:13Z
+
+ORB-SLAM3
+repository: https://github.com/UZ-SLAMLab/ORB_SLAM3.git
+Dockerfile ref: default branch (master), unpinned
+selected SHA: 4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4
+commit date: 2022-02-10T08:26:50Z
+reason: latest commit reachable from master at or before the Dockerfile introduction cutoff
+course patch: CLEAN; orb_slam_course.patch applies, then orb_slam_headless.patch applies cleanly
+
+GTSAM
+repository: https://github.com/borglab/gtsam.git
+Dockerfile ref: branch 4.2
+selected SHA: 4f66a491ffc83cf092d0d818b11dc35135521612
+commit date: 2023-09-04T02:21:18Z
+reason: latest commit reachable from branch 4.2 at or before the cutoff
+course patch: N/A
+
+OpenGV fork
+repository: https://github.com/marcusabate/opengv.git
+Dockerfile ref: default branch (master), unpinned
+selected SHA: 984e0d76a19e0afa9435f03adbc8aaccc9f92c23
+commit date: 2022-08-25T18:35:54Z
+reason: latest commit reachable from master at or before the cutoff; commit adds the march-native patch used by the course Dockerfile
+course patch: N/A (repository contains march_native_disable.patch)
+
+DBoW2
+repository: https://github.com/dorian3d/DBoW2.git
+Dockerfile ref: default branch (master), unpinned
+selected SHA: 3924753db6145f12618e7de09b7e6b258db93c6e
+commit date: 2020-05-12T14:09:09Z
+reason: latest commit reachable from master at or before the cutoff
+course patch: N/A
+
+Kimera-RPGO
+repository: https://github.com/MIT-SPARK/Kimera-RPGO.git
+Dockerfile ref: default branch (master), unpinned
+selected SHA: 9e1bf93fac8d87e04bc1784ecb312c216dcd4fc9
+commit date: 2023-07-25T15:32:30Z
+reason: latest commit reachable from master at or before the cutoff
+course patch: N/A
+
+Kimera-VIO
+repository: https://github.com/MIT-SPARK/Kimera-VIO.git
+Dockerfile ref: feature/prerelease (deleted upstream)
+selected SHA: 0ddc132603b41033421b393736803c5a27a41ed4
+commit date: 2023-10-27T13:44:03Z
+reason: last commit on the prerelease/v2-release lineage before the cutoff; next lineage commit is 9867d9cfc61406d94a80e3e85d1eb23281551305 dated 2023-11-13. The lineage is preserved by merged PR #220.
+course patch: N/A
+
+ORB fixed stack
+OpenCV 4.4.0 tag commit: c3bb57afeaf030f10939204d48d7c2a3842f4293 (2020-07-17 tag)
+Pangolin v0.6 tag commit: dd801d244db3a8e27b7fe8020cd751404aa818fd (2021-04-23 tag)
+Eigen 3.3.7 tag commit: cf794d3b741a6278df169e58461f8529f43bce5d
+GLEW 2.2.0 tag commit: 9fb23c3e61cbd2d581e33ff7d8579b572b38ee26
