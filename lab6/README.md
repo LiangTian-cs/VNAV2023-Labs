@@ -20,7 +20,7 @@ DISPLAY=:99 bash lab6/run_demo.sh
 
 ## 报告与结果
 
-- 正式报告 `report/autumn_lab6_report.pdf`，4页ICRA双栏。
+- 正式报告 `report/autumn_lab6_report.pdf`，5页ICRA双栏。
 - LaTeX源稿 `report/report.tex`，模板 `report/ieeeconf.cls`，图表和统计 `report/assets/`。
 - 课程四方法 `versions/017/lab_6/`，ROS包名 `lab_6`。
 - 最佳混合方法 `versions/015/`，日常入口 `run_best.sh`。
@@ -56,7 +56,7 @@ bash lab6/run_best.sh --limit 120 --label submission
 python lab6/tools/plot_results.py
 ```
 
-此脚本只读取本目录evidence中的CSV并生成报告图表。Python环境需NumPy和Matplotlib。
+此脚本从 evidence 生成办公室基准图表和统计。单抽样及全样本 Arun 图另用 python lab6/versions/024/plots.py。Python 环境需 NumPy 和 Matplotlib。
 
 ## 已验证的范围
 
@@ -67,6 +67,6 @@ python lab6/tools/plot_results.py
 - RGB-D平移误差采用米，2D方法采用单位方向L2，旋转曲线采用chordal距离。两种平移单位分开呈现。
 - 两点法使用课程允许的GT相对旋转。世界位姿显示使用上一帧GT和单目GT尺度。
 - 数据来自用户提供ROS2 office ZIP转换，原ROS1课程下载文件的字节身份无法确认。
-- 无RANSAC对照和新采Lab4视觉bag未计入选做完成。
+- [024 补充实验](versions/024/) 包含单次抽样与共识估计、自采穿门与立体深度诊断。逐对结果见 [evidence/024](evidence/024/)，包括估计失败事件和未跑完的降速对照。
 
-SOURCE_MAP.json记录原服务器文件来源，SHA256_MANIFEST.json记录本提交文件校验和。原算法代码按已验证版本保留，打包适配仅补齐新检出目录的workspace创建及相对路径绘图入口。
+SOURCE_MAP.json记录原服务器文件来源，SHA256_MANIFEST.json记录本提交文件校验和。024 的打包改动只涉及文件位置和运行入口。方向误差排除不足 1 mm 的基线，Arun 米制统计使用全部 3889 对。

@@ -76,8 +76,8 @@ Compiled: src/feature_tracker.cpp, sift_feature_tracker.cpp,
 lk_feature_tracker.cpp, course_entry.cpp. The executable is track_features.
 Original track_features.cpp/self_flow.cpp/ORB/FAST/SURF source files are
 uncompiled course reference/templates, NOT completed implementations.
-Supplementary Python comparisons are historical evidence, not replacements
-for unimplemented optional C++ trackers. SURF was skipped: nonfree unavailable.
+See ../versions/010/ for the later SURF, ORB, FAST+BRIEF and dense flow
+comparison. It is independent of these original C++ templates.
 
 Full-sequence evidence is from unchanged 005. Packaging-only 006 is separately
 clean-built and smoke-tested; see ../evidence/CLEAN_RUNTIME_CHECK.json and

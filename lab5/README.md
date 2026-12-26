@@ -12,11 +12,13 @@ tracking on both official bags, RANSAC statistics and explicit F-estimation
 failure records. Evidence from 005 is historical full-sequence evidence;
 006 separately verifies clean build/runtime after packaging changes.
 
-Limitations: SURF skipped (nonfree unavailable). ORB/FAST+BRIEF/Farneback
-comparisons were supplementary Python experiments, not implementations of
-the unused C++ course templates retained in src/. No claim that every MIT
-handout optional extension is complete. F-estimation failures are retained
-as geometry_valid=0, not silently removed or counted as successful geometry.
+[Experiment 010](versions/010/) adds SURF, ORB, FAST+BRIEF and Farneback flow.
+The new comparison uses the original image timestamps, a standalone Python
+driver and a C++ SURF entry point. The ROS C++ templates remain unchanged.
+Both sequences include failed fundamental matrix estimates as zero inliers.
+See the comparison tables in the report and run the following from the repository root.
+
+    python lab5/versions/010/check.py
 
 No datasets, environments, build products, credentials or Git metadata are
 included. Dataset SHA256 values are in evidence/INPUTS.json. Full data and

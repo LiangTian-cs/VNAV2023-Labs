@@ -1,10 +1,10 @@
 {
-  "pages": 4,
+  "pages": 5,
   "all_pages_rendered_and_visually_inspected": true,
   "formula_and_figure_layout_checked": true,
-  "report_sha256": "1368d35fb7a5e4af92a6ebe506f7452bae759ee3efe514fcb56d2f1e5e428b54",
-  "latex_engine": "tectonic",
-  "source": "server lab6/versions/017/report, limited transfer authorized by user",
-  "final_pdf": "/Users/apple/Documents/ChatGPT/\u673a\u5668\u4eba\u5c0f\u7ec4\u96c6\u6210\u9879\u76ee/output/pdf/autumn_lab6_report.pdf",
+  "report_sha256": "153e1f3929a61a7ce157e1e297f0bc2b088e067edb062fdafc646640c60fa2e3",
+  "latex_engine": "tectonic 0.17.0",
+  "source": "report/report.tex",
+  "final_pdf": "report/autumn_lab6_report.pdf",
   "latest_render_matches_inspected_pages": true
 }

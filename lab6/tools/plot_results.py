@@ -36,7 +36,9 @@ for label,r in [('5pt',rows[0]),('8pt + refit',rows[1]),('Hybrid',hybrid)]:
 ax.set(xlabel='Unit direction L2',ylabel='Cumulative fraction',xlim=(0,2));ax.legend();save(fig,'hybrid_cdf')
 stats=[]
 for i,r in enumerate(rows):
-    mask=values(r,'baseline_m')>=.001;x=values(r,'translation_error')[mask];angle=values(r,'rotation_rad')*180/np.pi
+    x=values(r,'translation_error')
+    if i!=3: x=x[values(r,'baseline_m')>=.001]
+    angle=values(r,'rotation_rad')*180/np.pi
     row=dict(method=labels[i],rotation_frames=len(r),direction_or_metric_frames=len(x),
        rotation_median_deg=float(np.median(angle)),rotation_p95_deg=float(np.percentile(angle,95)),
        translation_unit='m' if i==3 else 'unit_direction_L2',translation_median=float(np.median(x)),translation_p95=float(np.percentile(x,95)),
@@ -47,8 +49,8 @@ for i,r in enumerate(rows):
     stats.append(row)
 (OUT/'method_statistics.json').write_text(json.dumps(stats,indent=2)+'\n')
 with (OUT/'method_statistics.csv').open('w') as f:
-    fields=sorted(set().union(*(r.keys() for r in stats)));w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(stats)
-manifest=dict(source_four_methods=str(BASE),source_hybrid=str(FAST),no_new_estimation=True,
+    fields=sorted(set().union(*(r.keys() for r in stats)));w=csv.DictWriter(f,lineterminator="\n",fieldnames=fields);w.writeheader();w.writerows(stats)
+manifest=dict(source_four_methods=str(BASE.relative_to(ROOT)),source_hybrid=str(FAST.relative_to(ROOT)),no_new_estimation=True,
                frames=3890,pairs=3889,direction_statistic_baseline_min_m=.001,excluded_from_direction_statistics_only=2)
 (OUT/'PROVENANCE.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print(json.dumps(stats,indent=2));print('REPORT_ASSETS',OUT)

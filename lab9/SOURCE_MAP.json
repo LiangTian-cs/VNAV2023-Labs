@@ -443,5 +443,30 @@
     "source": null,
     "source_sha256": null,
     "packaging_changes": "New package usage/build/verification file; not an original algorithm result"
+  },
+  "laser/laser.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/006_report_review/laser.py",
+    "source_sha256": "935e14a670b40b0178594fe81df4d5d8aca282a4d565d39c5403ae746078e261",
+    "packaging_changes": false
+  },
+  "laser/stratify.py": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/006_report_review/stratify.py",
+    "source_sha256": "adbb28be357a9b27b6f126532b86b67d0d1fc3c67e7ef28e0bf2601ad5f0fc2f",
+    "packaging_changes": false
+  },
+  "laser/laser_poses.csv": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/006_report_review/laser_poses.csv",
+    "source_sha256": "55e8ceba2a7a60cde3fe135d146cd6465fba661417eb480229bac3a80965941b",
+    "packaging_changes": false
+  },
+  "laser/laser.json": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/006_report_review/laser.json",
+    "source_sha256": "9de01dca6a48903c4540e01d6306f68c8d4f5233ffe6fe6f9a5cf851e427648a",
+    "packaging_changes": false
+  },
+  "laser/strata.txt": {
+    "source": "/root/autodl-tmp/vnav2023/lab9/experiments/006_report_review/strata.log",
+    "source_sha256": "b4d8796866e2db2339119ecce41d59afecd956d7bc0860da532c27817c6d039c",
+    "packaging_changes": false
   }
 }
